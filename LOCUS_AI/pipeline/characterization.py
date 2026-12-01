@@ -11,14 +11,14 @@ def characterize_dataset(df, dataset_name="dataset"):
 
     report = {}
 
-    # Identificacao
+    # Identificação
     report["dataset"] = dataset_name
 
-    # Dimensoes
+    # Dimensões
     report["rows"] = len(df)
     report["columns"] = len(df.columns)
 
-    # Memoria
+    # Memória
     report["memory_mb"] = round(
         df.memory_usage(deep=True).sum()
         / (1024 ** 2),
@@ -41,7 +41,7 @@ def characterize_dataset(df, dataset_name="dataset"):
         .to_dict()
     )
 
-    # Valores unicos
+    # Valores únicos
     report["unique_values"] = (
         df.nunique().to_dict()
     )
@@ -51,7 +51,7 @@ def characterize_dataset(df, dataset_name="dataset"):
         df.duplicated().sum()
     )
 
-    # Estatisticas numericas
+    # Estatísticas numéricas
     report["numeric_statistics"] = (
         df.describe().round(2).to_dict()
     )
@@ -78,7 +78,7 @@ def profile_file(file_path):
 
 def print_report(report):
     """
-    Apresenta o relatorio no terminal.
+    Apresenta o relatório no terminal.
     """
 
     print("\n" + "=" * 50)
@@ -87,7 +87,7 @@ def print_report(report):
 
     print(f"Linhas: {report['rows']}")
     print(f"Colunas: {report['columns']}")
-    print(f"Memoria: {report['memory_mb']} MB")
+    print(f"Memória: {report['memory_mb']} MB")
 
     print("\nTIPOS DE DADOS")
     print(pd.Series(report["data_types"]))
@@ -98,13 +98,13 @@ def print_report(report):
     print("\nVALORES EM FALTA (%)")
     print(pd.Series(report["missing_percentage"]))
 
-    print("\nVALORES UNICOS")
+    print("\nVALORES ÚNICOS")
     print(pd.Series(report["unique_values"]))
 
     print("\nLINHAS DUPLICADAS")
     print(report["duplicate_rows"])
 
-    print("\nESTATISTICAS NUMERICAS")
+    print("\nESTATÍSTICAS NUMÉRICAS")
     print(pd.DataFrame(
         report["numeric_statistics"]
-    ).T)   
+    ).T)

@@ -1,0 +1,21 @@
+
+# Dados originais e processados
+data/raw/
+data/interim/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Ficheiros temporários
+*.tmp
+.DS_Store

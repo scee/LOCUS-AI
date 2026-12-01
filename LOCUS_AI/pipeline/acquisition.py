@@ -25,7 +25,7 @@ def load_dataset(
     separator : str
         Delimitador dos ficheiros CSV.
     encoding : str
-        Codificacao dos ficheiros CSV.
+        Codificação dos ficheiros CSV.
 
     Returns
     -------
@@ -37,14 +37,14 @@ def load_dataset(
 
     if not path.exists():
         raise FileNotFoundError(
-            f"Ficheiro nao encontrado: {path}"
+            f"Ficheiro não encontrado: {path}"
         )
 
     extension = path.suffix.lower()
 
     if extension not in SUPPORTED_FORMATS:
         raise ValueError(
-            f"Formato nao suportado: {extension}"
+            f"Formato não suportado: {extension}"
         )
 
     if extension == ".csv":
@@ -66,7 +66,7 @@ def load_dataset(
 
 def list_datasets(directory):
     """
-    Lista os datasets disponiveis numa pasta.
+    Lista os datasets disponíveis numa pasta.
     """
 
     directory = Path(directory)
@@ -87,7 +87,7 @@ def list_datasets(directory):
 
 def get_dataset_info(file_path):
     """
-    Obtem informacao basica sobre um ficheiro
+    Obtém informação básica sobre um ficheiro
     sem carregar o dataset completo.
     """
 
