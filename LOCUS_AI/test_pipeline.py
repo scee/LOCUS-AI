@@ -1,4 +1,3 @@
-
 from pipeline.acquisition import list_datasets
 from pipeline.characterization import (
     profile_file,
@@ -21,22 +20,22 @@ if datasets:
 
     print_report(report)
 
-print("\n--- PRIMEIRAS OBSERVAÇÕES ---")
-print(df.head(10).to_string())
+    """
+    print("\n--- PRIMEIRAS OBSERVAÇÕES ---")
+    print(df.head(10).to_string())
 
-print("\n--- NOMES DAS COLUNAS ---")
-print(df.columns.tolist())
+    print("\n--- NOMES DAS COLUNAS ---")
+    print(df.columns.tolist())
 
-print("\n--- VALORES DE ENERGIA ATIVA ---")
-print(df["Energia Ativa"].head(10))
+    print("\n--- VALORES DE ENERGIA ATIVA ---")
+    print(df["Energia Ativa"].head(10))
 
-print("\n--- SEGUNDA COLUNA DE ENERGIA ---")
-print(df["Energia Ativa.1"].head(10))
+    print("\n--- SEGUNDA COLUNA DE ENERGIA ---")
+    print(df["Energia Ativa.1"].head(10))
 
-print("\n--- CÓDIGOS POSTAIS ESPECIAIS ---")
-print(
-    df["Código Postal"].value_counts().head(15)
-)
+    print("\n--- CÓDIGOS POSTAIS ESPECIAIS ---")
+    print(df["Código Postal"].value_counts().head(15))
 
-print("\n--- DATAS ---")
-print(df["Data"].head(10))
+    print("\n--- DATAS ---")
+    print(df["Data"].head(10))
+    """
