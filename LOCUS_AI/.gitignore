@@ -6,12 +6,13 @@ data/processed/
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 
 # Ambientes virtuais
 .venv/
 venv/
+.env
 
 # Jupyter Notebook
 .ipynb_checkpoints/
