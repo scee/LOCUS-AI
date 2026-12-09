@@ -1,0 +1,383 @@
+﻿dataset;column;inferred_type;non_null_count;null_count;null_percentage;distinct_count;distinct_truncated;numeric_count;numeric_invalid_count;numeric_min;numeric_max;numeric_mean;negative_count;zero_count;average_text_length;min_text_length;max_text_length;sample_values
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Ano;numeric;28248;0;0.0;6;False;28248;0;2021.0;2026.0;2023.7946403285189;0;0;4.0;4.0;4.0;2021 | 2021 | 2021 | 2021 | 2021
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Mês;numeric;28248;0;0.0;12;False;28248;0;1.0;12.0;6.4036037949589355;0;0;1.2422118380062306;1.0;2.0;11 | 11 | 11 | 11 | 11
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Data;text_or_date;28248;0;0.0;58;False;0;28248;;;;0;0;7.0;7.0;7.0;2021-11 | 2021-11 | 2021-11 | 2021-11 | 2021-11
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Energia Ativa;text_or_date;28248;0;0.0;28190;False;0;28248;;;;0;0;14.489131973945058;6.0;18.0;3830791722.719 kWh | 4337.369 kWh | 4695.038 kWh | 2829.564 kWh | -1072.154 kWh
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Código Postal;numeric;28248;0;0.0;518;False;28248;0;-1.0;8970.0;4336.719449164542;12;0;3.9991503823279526;2.0;4.0;-1 | 1000 | 1150 | 1400 | 1685
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Energia Ativa.1;numeric;28248;0;0.0;28190;False;28248;0;-4583733.176;4064116978.161;7916710.493721183;1619;8;10.494158878504672;3.0;14.0;3830791722.719 | 4337.369 | 4695.038 | 2829.564 | -1072.154
+20-caracterizacao-pes-contrato-ativo.csv;Ano;numeric;903191;0;0.0;5;False;903191;0;2022.0;2026.0;2023.9078301267396;0;0;4.0;4.0;4.0;2022 | 2022 | 2022 | 2022 | 2022
+20-caracterizacao-pes-contrato-ativo.csv;Mês;numeric;903191;0;0.0;12;False;903191;0;1.0;12.0;6.378414975348514;0;0;1.2274568723559025;1.0;2.0;12 | 12 | 12 | 12 | 12
+20-caracterizacao-pes-contrato-ativo.csv;Data;text_or_date;903191;0;0.0;57;False;0;903191;;;;0;0;7.0;7.0;7.0;2022-12 | 2022-12 | 2022-12 | 2022-12 | 2022-12
+20-caracterizacao-pes-contrato-ativo.csv;Distrito;text_or_date;903191;0;0.0;18;False;0;903191;;;;0;0;7.135038989538204;4.0;16.0;Portalegre | Santarém | Guarda | Santarém | Santarém
+20-caracterizacao-pes-contrato-ativo.csv;Concelho;text_or_date;903191;0;0.0;278;False;0;903191;;;;0;0;10.080049513336602;4.0;27.0;Arronches | Abrantes | Sabugal | Ourém | Alcanena
+20-caracterizacao-pes-contrato-ativo.csv;Freguesia;text_or_date;894123;9068;1.004;2706;False;0;894123;;;;0;0;15.30461692630656;2.0;59.0;Assunção | São Facundo e Vale de Mós | Vila do Touro | Rio de Couros e Casal dos Bernardos | Minde
+20-caracterizacao-pes-contrato-ativo.csv;Tipo de Instalação;text_or_date;903191;0;0.0;4;False;0;903191;;;;0;0;11.980830189849101;6.0;18.0;Não Doméstico | Doméstico | Doméstico | Não Doméstico | Não Doméstico
+20-caracterizacao-pes-contrato-ativo.csv;Nível de Tensão;text_or_date;903191;0;0.0;3;False;0;903191;;;;0;0;21.259729115989863;19.0;32.0;Baixa Tensão Normal | Baixa Tensão Normal | Baixa Tensão Normal | Baixa Tensão Normal | Muito Alta, Alta e Média Tensões
+20-caracterizacao-pes-contrato-ativo.csv;cpes;numeric;903191;0;0.0;13997;False;903191;0;1.0;39143.0;410.7247913232085;0;0;1.9888141046578187;1.0;5.0;247 | 793 | 235 | 198 | 19
+20-caracterizacao-pes-contrato-ativo.csv;CodDistrito;numeric;903191;0;0.0;18;False;903191;0;1.0;18.0;9.648729892126914;0;0;1.5099596873750956;1.0;2.0;12 | 14 | 9 | 14 | 14
+20-caracterizacao-pes-contrato-ativo.csv;CodDistritoConcelho;numeric;903191;0;0.0;278;False;903191;0;101.0;1824.0;973.0699696963322;0;0;3.509959687375096;3.0;4.0;1202 | 1401 | 911 | 1421 | 1402
+20-caracterizacao-pes-contrato-ativo.csv;coddistritoconcelhofreguesia;mixed;903191;0;0.0;3184;False;900449;2742;10103.0;182415.0;97528.89365971865;0;0;6.0;6.0;6.0;120201 | 140123 | 091139 | 142122 | 140206
+25-plr-producao-renovavel.csv;Ano;numeric;278;0;0.0;6;False;278;0;2021.0;2026.0;2024.1187050359713;0;0;4.0;4.0;4.0;2022 | 2022 | 2023 | 2023 | 2022
+25-plr-producao-renovavel.csv;Mês;numeric;278;0;0.0;12;False;278;0;1.0;12.0;6.899280575539568;0;0;1.2985611510791366;1.0;2.0;9 | 2 | 2 | 2 | 3
+25-plr-producao-renovavel.csv;Concelho;text_or_date;278;0;0.0;115;False;0;278;;;;0;0;9.172661870503598;4.0;24.0;Moura | Tomar | Tomar | Tomar | Serpa
+25-plr-producao-renovavel.csv;Código Concelho;numeric;278;0;0.0;115;False;278;0;101.0;1824.0;998.910071942446;0;0;3.550359712230216;3.0;4.0;210 | 1418 | 1418 | 1418 | 213
+25-plr-producao-renovavel.csv;Potência de Ligação;numeric;278;0;0.0;92;False;278;0;0.0;48900.0;6317.3525179856115;0;12;3.9568345323741005;1.0;5.0;1075 | 2250 | 9000 | 1000 | 45000
+25-plr-producao-renovavel.csv;Pedidos de ligação à rede executados;numeric;278;0;0.0;18;False;278;0;1.0;28.0;2.553956834532374;0;0;1.0431654676258992;1.0;2.0;1 | 1 | 9 | 1 | 1
+26-centrais.csv;Ano;numeric;83470;0;0.0;6;False;83470;0;2021.0;2026.0;2023.7335449862226;0;0;4.0;4.0;4.0;2024 | 2024 | 2024 | 2024 | 2024
+26-centrais.csv;Mês;numeric;83470;0;0.0;12;False;83470;0;1.0;12.0;6.481214807715347;0;0;1.253168803162813;1.0;2.0;5 | 5 | 5 | 5 | 5
+26-centrais.csv;Concelho;text_or_date;83470;0;0.0;278;False;0;83470;;;;0;0;9.774553731879717;4.0;27.0;Vila do Bispo | Vouzela | Vizela | Castelo Branco | Braga
+26-centrais.csv;Código Concelho;numeric;83470;0;0.0;278;False;83470;0;101.0;1824.0;986.9827962142087;0;0;3.5685994968252066;3.0;4.0;815 | 1824 | 314 | 502 | 303
+26-centrais.csv;Potência de Ligação;numeric;81890;1580;1.8929;5931;False;81890;0;0.0;6930.0;20.43741494687996;0;3323;3.877958236658933;3.0;7.0;4.0 | 25.7 | 2.12 | 6.45 | 0.0
+26-centrais.csv;Processos Concluídos;numeric;83470;0;0.0;126;False;83470;0;1.0;984.0;3.291661674853241;0;0;1.0527974122439199;1.0;3.0;1 | 3 | 2 | 4 | 1
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Ano;numeric;315554;0;0.0;7;False;315554;0;2020.0;2026.0;2023.278095032863;0;0;4.0;4.0;4.0;2025 | 2020 | 2021 | 2021 | 2021
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Mês;numeric;315554;0;0.0;12;False;315554;0;1.0;12.0;6.41211013012036;0;0;1.241549782287659;1.0;2.0;10 | 11 | 6 | 10 | 12
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Data;text_or_date;315554;0;0.0;70;False;0;315554;;;;0;0;7.0;7.0;7.0;2025-10 | 2020-11 | 2021-06 | 2021-10 | 2021-12
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Distrito;text_or_date;315554;0;0.0;18;False;0;315554;;;;0;0;7.045646703892202;4.0;16.0;Viana do Castelo | Coimbra | Guarda | Portalegre | Lisboa
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Concelho;text_or_date;315554;0;0.0;296;False;0;315554;;;;0;0;10.05072348948199;4.0;27.0;Ponte da Barca | Góis | Sabugal | Avis | Lisboa
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Freguesia;text_or_date;313397;2157;0.6836;2722;False;0;313397;;;;0;0;14.54611562969652;2.0;30.0;LAVRADAS | GOIS | UF SANTO ESTEVAO E MOITA | UF BENAVILA E VALONGO | SAO VICENTE
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Nível de Tensão;text_or_date;315554;0;0.0;2;False;0;315554;;;;0;0;19.149140876046573;12.0;32.0;Baixa Tensão | Muito Alta, Alta e Média Tensões | Baixa Tensão | Muito Alta, Alta e Média Tensões | Muito Alta, Alta e Média Tensões
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Energia Ativa;numeric;315554;0;0.0;>=50000;True;315554;0;-6390.789;97336188.103;858706.5681864752;411;18;9.708576028191688;3.0;12.0;109197.301 | 9700.48 | 61740.634 | 122971.065 | 703784.069
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Código Distrito;numeric;315554;0;0.0;18;False;315554;0;1.0;18.0;9.635428484506614;0;0;1.5146821146301426;1.0;2.0;16 | 6 | 9 | 12 | 11
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Código Concelho;mixed;315554;0;0.0;296;False;313779;1775;101.0;1824.0;972.0519027723334;0;0;4.0;4.0;4.0;1606 | 0606 | 0911 | 1203 | 1106
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Código Freguesia;mixed;315554;0;0.0;3202;False;312723;2831;10103.0;182415.0;97448.83027151825;0;0;6.0;6.0;6.0;160611 | 060604 | 091146 | 120310 | 110667
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;mes_int;numeric;315554;0;0.0;12;False;315554;0;1.0;12.0;6.41211013012036;0;0;1.241549782287659;1.0;2.0;10 | 11 | 6 | 10 | 12
+8-total-upac-mensal.csv;Data;text_or_date;545498;0;0.0;46;False;0;545498;;;;0;0;7.0;7.0;7.0;2025-11 | 2025-11 | 2025-11 | 2025-11 | 2025-11
+8-total-upac-mensal.csv;Ano;numeric;545498;0;0.0;4;False;545498;0;2023.0;2026.0;2024.5162640376316;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+8-total-upac-mensal.csv;Mês;numeric;545498;0;0.0;12;False;545498;0;1.0;12.0;6.419149107787746;0;0;1.227881678759592;1.0;2.0;11 | 11 | 11 | 11 | 11
+8-total-upac-mensal.csv;Distrito;text_or_date;545498;0;0.0;18;False;0;545498;;;;0;0;6.6840685025426305;4.0;16.0;Leiria | Leiria | Leiria | Leiria | Leiria
+8-total-upac-mensal.csv;Concelho;text_or_date;545498;0;0.0;278;False;0;545498;;;;0;0;9.77660596372489;4.0;27.0;Leiria | Leiria | Leiria | Leiria | Leiria
+8-total-upac-mensal.csv;Freguesia;text_or_date;545498;0;0.0;2950;False;0;545498;;;;0;0;16.89058255025683;2.0;114.0;Parceiros e Azoia | Santa Eufémia e Boa Vista | Santa Eufémia e Boa Vista | Souto da Carpalhosa e Ortigosa | Souto da Carpalhosa e Ortigosa
+8-total-upac-mensal.csv;Código Postal;numeric;545498;0;0.0;464;False;545498;0;1000.0;8970.0;4515.094550300826;0;0;4.0;4.0;4.0;2410 | 2420 | 2420 | 2425 | 2425
+8-total-upac-mensal.csv;Tipo de Tecnologia;text_or_date;545477;21;0.0038;9;False;0;545477;;;;0;0;5.355292707116891;5.0;23.0;Solar | Solar | Solar | Solar | Solar
+8-total-upac-mensal.csv;Nível de Tensão;text_or_date;545483;15;0.0027;4;False;0;545483;;;;0;0;2.803374257309577;2.0;3.0;BTE | BTE | BTN | BTE | BTN
+8-total-upac-mensal.csv;Escalão de Potência Instalada (kW);text_or_date;545498;0;0.0;6;False;0;545498;;;;0;0;8.348091102075534;2.0;10.0;]20.7, 30] | ]20.7, 30] | ]20.7, 30] | ]20.7, 30] | ]20.7, 30]
+8-total-upac-mensal.csv;Número de Instalações;numeric;545498;0;0.0;1166;False;545498;0;1.0;2450.0;19.226002661787945;0;0;3.294065239469256;3.0;6.0;1.0 | 1.0 | 1.0 | 4.0 | 6.0
+8-total-upac-mensal.csv;Potência Total Instalada UPAC (kW);numeric;545498;0;0.0;40586;False;545498;0;0.0;40600.0;147.28724204305058;0;24;4.68322706957679;3.0;18.0;25.0 | 29.93 | 25.0 | 111.15 | 159.84
+8-total-upac-mensal.csv;Código Distrito;numeric;545498;0;0.0;18;False;545498;0;1.0;18.0;9.469838569527294;0;0;1.54200748673689;1.0;2.0;10 | 10 | 10 | 10 | 10
+8-total-upac-mensal.csv;Código Concelho;numeric;545498;0;0.0;278;False;545498;0;101.0;1824.0;955.5039981814782;0;0;3.54200748673689;3.0;4.0;1009 | 1009 | 1009 | 1009 | 1009
+8-total-upac-mensal.csv;Código Freguesia;mixed;545498;0;0.0;3179;False;543625;1873;10103.0;182415.0;95793.65553460566;0;0;6.0;6.0;6.0;100937 | 100939 | 100939 | 100940 | 100940
+apoios-baixa-tensao.csv;Geo Point;text_or_date;2994636;0;0.0;>=50000;True;0;2994636;;;;0;0;35.60740270269909;29.0;39.0;39.0551641549723, -7.435183206564111 | 39.581782596211305, -7.72693471257928 | 38.965779313834, -7.75693804340646 | 38.963675331503, -7.758920055477681 | 38.9665823089723, -7.75024304698702
+apoios-baixa-tensao.csv;Distrito;numeric;1733080;1261556;42.1272;20;False;1733080;0;2.0;17.0;10.47994149144875;0;0;2.9667591801878737;1.0;4.0;12.0 | 12.0 | 12.0 | 12.0 | 12.0
+apoios-baixa-tensao.csv;Concelho;numeric;1733080;1261556;42.1272;290;False;1733080;0;201.0;1714.0;1056.2487173125303;0;0;4.966759180187873;3.0;6.0;1211.0 | 1212.0 | 1215.0 | 1215.0 | 1215.0
+cadastro_iluminacao_publica.csv;Ano;numeric;9849;0;0.0;1;False;9849;0;2026.0;2026.0;2026.0;0;0;4.0;4.0;4.0;2026 | 2026 | 2026 | 2026 | 2026
+cadastro_iluminacao_publica.csv;Mês;numeric;9849;0;0.0;1;False;9849;0;11.0;11.0;11.0;0;0;2.0;2.0;2.0;11 | 11 | 11 | 11 | 11
+cadastro_iluminacao_publica.csv;Distrito;text_or_date;9849;0;0.0;18;False;0;9849;;;;0;0;7.194232917047416;4.0;16.0;Aveiro | Aveiro | Aveiro | Aveiro | Aveiro
+cadastro_iluminacao_publica.csv;Concelho;text_or_date;9849;0;0.0;278;False;0;9849;;;;0;0;10.100314752766778;4.0;27.0;Águeda | Águeda | Águeda | Águeda | Águeda
+cadastro_iluminacao_publica.csv;Freguesia;text_or_date;9849;0;0.0;2920;False;0;9849;;;;0;0;14.883439943141436;2.0;114.0;Aguada de Cima | Fermentelos | Fermentelos | Fermentelos | Valongo do Vouga
+cadastro_iluminacao_publica.csv;Tipo de Lâmpada;text_or_date;9849;0;0.0;7;False;0;9849;;;;0;0;8.833079500456899;3.0;19.0;LED | LED | Mercúrio | Outros/Não definido | LED
+cadastro_iluminacao_publica.csv;Luminárias;numeric;9849;0;0.0;1657;False;9849;0;1.0;9913.0;347.1280333028734;0;0;4.243070362473348;3.0;6.0;1829.0 | 853.0 | 1.0 | 49.0 | 326.0
+cadastro_iluminacao_publica.csv;Lâmpadas por Luminária;numeric;9809;40;0.4061;1633;False;9809;0;1.0;9717.0;338.24589662554797;0;0;4.23488632888164;3.0;6.0;1823.0 | 830.0 | 1.0 | 49.0 | 326.0
+cadastro_iluminacao_publica.csv;Lâmpadas;numeric;9809;40;0.4061;1644;False;9809;0;1.0;9917.0;348.9665613212356;0;0;4.245182995208482;3.0;6.0;1893.0 | 853.0 | 1.0 | 49.0 | 326.0
+cadastro_iluminacao_publica.csv;Potência Instalada Total (W);numeric;8965;884;8.9755;4809;False;8965;0;15.0;1022250.0;19828.138210329183;0;0;7.872950362520915;4.0;18.0;67608.20021820068 | 32329.90027618408 | 50.0 | 12061.200103759766 | 368.0
+cadastro_iluminacao_publica.csv;CodDistrito;numeric;9849;0;0.0;18;False;9849;0;1.0;18.0;9.711341252919079;0;0;1.518022134226825;1.0;2.0;1 | 1 | 1 | 1 | 1
+cadastro_iluminacao_publica.csv;CodDistritoConcelho;numeric;9849;0;0.0;278;False;9849;0;101.0;1824.0;979.5089856838258;0;0;3.518022134226825;3.0;4.0;101 | 101 | 101 | 101 | 101
+cadastro_iluminacao_publica.csv;coddistritoconcelhofreguesia;mixed;9849;0;0.0;3146;False;9779;70;10103.0;182415.0;98453.38746293077;0;0;6.0;6.0;6.0;010103 | 010109 | 010109 | 010109 | 010119
+capacidade-rececao-rnd.csv;Chave;text_or_date;470;0;0.0;470;False;0;470;;;;0;0;28.85531914893617;20.0;47.0;0809S5060500MONCHIQUEPortimão | 0211S5053600SÃO TEOTÓNIOPortimão | 0811S5060400PORTO DE LAGOSPortimão | 0813S5061900SÃO BARTOLOMEU MESSINESTunes | 0806P5061500LAMEIRASTunes
+capacidade-rececao-rnd.csv;Tipo de Instalação;text_or_date;470;0;0.0;2;False;0;470;;;;0;0;5.0;5.0;5.0;SE AT | SE AT | SE AT | SE AT | PC AT
+capacidade-rececao-rnd.csv;NUT III;text_or_date;470;0;0.0;24;False;0;470;;;;0;0;14.963829787234042;3.0;27.0;Algarve | Alentejo Litoral | Algarve | Algarve | Algarve
+capacidade-rececao-rnd.csv;Código;text_or_date;470;0;0.0;462;False;0;470;;;;0;0;12.0;12.0;12.0;0809S5060500 | 0211S5053600 | 0811S5060400 | 0813S5061900 | 0806P5061500
+capacidade-rececao-rnd.csv;Instalação;text_or_date;470;0;0.0;463;False;0;470;;;;0;0;9.7;3.0;27.0;MONCHIQUE | SÃO TEOTÓNIO | PORTO DE LAGOS (*) | SÃO BARTOLOMEU MESSINES (*) | LAMEIRAS
+capacidade-rececao-rnd.csv;Distrito;text_or_date;470;0;0.0;18;False;0;470;;;;0;0;6.536170212765957;4.0;14.0;Faro | Beja | Faro | Faro | Faro
+capacidade-rececao-rnd.csv;Concelho;text_or_date;470;0;0.0;178;False;0;470;;;;0;0;8.853191489361702;4.0;22.0;Monchique | Odemira | Portimão | Silves | Lagoa
+capacidade-rececao-rnd.csv;potencia_de_ligacao_ligado_mva_rari;numeric;467;3;0.6383;438;False;467;0;0.0;122.85338;16.59537062098501;0;25;10.84154175588865;3.0;18.0;11.5908 | 13.907330000000004 | 12.24316 | 8.90149 | 0.0
+capacidade-rececao-rnd.csv;potencia_de_ligacao_comprometido_mva_rari;numeric;467;3;0.6383;379;False;467;0;0.0;79.9;5.834863982869379;0;76;5.483940042826553;3.0;18.0;0.298 | 6.802 | 24.35677 | 2.576 | 0.0
+capacidade-rececao-rnd.csv;potencia_de_ligacao_em_confirmacao_mva_rari;numeric;467;3;0.6383;90;False;467;0;0.0;61.343;2.0910384368308352;0;343;3.310492505353319;3.0;17.0;0.0 | 0.0 | 0.0 | 0.0 | 0.0
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_rari;mixed;467;3;0.6383;18;False;108;359;0.0;36.8;1.7296296296296294;0;92;1.0813704496788008;1.0;4.0;- | 0 | - | - | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_rari;mixed;467;3;0.6383;105;False;249;218;0.0;76.4;12.332128514056226;0;126;1.6595289079229123;1.0;4.0;0 | - | 10.6 | 6.5 | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_rari;mixed;467;3;0.6383;54;False;74;393;0.0;71.8;32.74864864864865;0;10;1.3447537473233404;1.0;4.0;- | - | - | - | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_rari;mixed;467;3;0.6383;129;False;382;85;0.0;221.6;16.753935835175437;0;207;2.4710920770877944;1.0;18.0;- | 0 | 29.7 | 10.5 | 37.3
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (RARI);numeric;467;3;0.6383;163;False;467;0;0.0;221.6;21.90781171621167;0;221;4.0214132762312635;3.0;18.0;0.0 | 0.0 | 29.7 | 10.5 | 37.37737302005407
+capacidade-rececao-rnd.csv;grupo_at_mva_rari;numeric;467;3;0.6383;105;False;467;0;0.0;260.8;44.611913408249116;0;193;4.190578158458244;3.0;18.0;0.0 | 0.0 | 29.7 | 10.5 | 55.0
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_rari;text_or_date;467;3;0.6383;66;False;0;467;;;;0;0;7.494646680942184;4.0;14.0;Portimão | Portimão | Portimão | Tunes | Tunes
+capacidade-rececao-rnd.csv;grupo_de_subestacoes_rari;text_or_date;459;11;2.3404;406;False;0;459;;;;0;0;43.333333333333336;4.0;103.0;Monchique, Aljezur, São Teotónio | São Teotónio, Aljezur, Monchique | Porto de Lagos, Portimão, Lagos, Vila do Bispo | São Bartolomeu Messines | Lagoa, Armação de Pera, Vilamoura B, Vilamoura, Montechoro, Albufeira
+capacidade-rececao-rnd.csv;notas;text_or_date;193;277;58.9362;61;False;0;193;;;;0;0;3.5854922279792745;3.0;4.0;(a) | (a) | (d) | (e) | (e)
+capacidade-rececao-rnd.csv;justificacao;text_or_date;193;277;58.9362;59;False;0;193;;;;0;0;129.279792746114;45.0;202.0;Saturação da capacidade máxima admissível na LN60 6371 PORTIMÃO (REN)-ALJEZUR. | Saturação da capacidade máxima admissível na LN60 6371 PORTIMÃO (REN)-ALJEZUR. | Garantia de estabilidade da malha fechada Ferreira do Alentejo (REN)-Beja-Ferreira Alentejo, na falha de qualquer uma da | Garantia de estabilidade da malha fechada Alqueva (REN)-Moura-PCAT Pias-PCAT Ínsua, na falha da LN60 6207 ALQUEVA (REN)- | Garantia de estabilidade da malha fechada Alqueva (REN)-Moura-PCAT Pias-PCAT Ínsua, na falha da LN60 6207 ALQUEVA (REN)-
+capacidade-rececao-rnd.csv;data_rari;numeric;458;12;2.5532;1;False;458;0;2025.0;2025.0;2025.0;0;0;6.0;6.0;6.0;2025.0 | 2025.0 | 2025.0 | 2025.0 | 2025.0
+capacidade-rececao-rnd.csv;potencia_de_ligacao_ligado_mva_ultimo_trimestre;numeric;470;0;0.0;442;False;470;0;0.0;122.66716;16.90459963829787;0;18;11.495744680851065;3.0;18.0;11.58244 | 14.072670000000004 | 12.45516 | 10.735590000000002 | 0.0
+capacidade-rececao-rnd.csv;Potência de Ligação-Comprometido [MVA] (Último Trimestre);numeric;470;0;0.0;378;False;470;0;0.0;79.9;5.50711614893617;0;75;5.261702127659574;3.0;18.0;0.298 | 6.77 | 24.01677 | 0.856 | 0.0
+capacidade-rececao-rnd.csv;potencia_de_ligacao_em_confirmacao_mva_ultimo_trimestre;numeric;470;0;0.0;89;False;470;0;0.0;61.343;2.043489255319149;0;346;3.3;3.0;17.0;0.0 | 0.0 | 0.0 | 0.0 | 0.0
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_ultimo_trimestre;mixed;470;0;0.0;16;False;109;361;0.0;22.5;1.3449541284403672;0;95;1.0617021276595744;1.0;4.0;- | 0 | - | - | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_ultimo_trimestre;mixed;470;0;0.0;106;False;250;220;0.0;69.4;12.3552;0;128;1.6425531914893616;1.0;4.0;0 | - | 10.7 | 6.4 | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_ultimo_trimestre;mixed;470;0;0.0;56;False;74;396;0.0;71.8;32.652702702702705;0;10;1.3851063829787233;1.0;4.0;- | - | - | - | -
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_ultimo_trimestre;mixed;470;0;0.0;127;False;385;85;0.0;222.1;16.713845372647665;0;213;2.4063829787234043;1.0;18.0;- | 0 | 29.8 | 10.4 | 41.3
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (Último Trimestre);mixed;41;429;91.2766;6;False;1;40;13.5;13.5;13.5;0;0;3.024390243902439;3.0;4.0;(*) | (*) | (*) | (*) | (A)
+capacidade-rececao-rnd.csv;grupo_at_mva_ultimo_trimestre;numeric;470;0;0.0;162;False;470;0;0.0;222.1;21.83226198064507;0;227;3.9851063829787234;3.0;18.0;0.0 | 0.0 | 29.8 | 10.4 | 41.32714302005407
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_ultimo_trimestre;mixed;470;0;0.0;102;False;469;1;0.0;262.6;44.44893809618553;0;199;2.872340425531915;1.0;18.0;0 | 0 | 29.8 | 10.4 | 65
+capacidade-rececao-rnd.csv;data_ultimo_trimestre;text_or_date;470;0;0.0;1;False;0;470;;;;0;0;6.0;6.0;6.0;3T2026 | 3T2026 | 3T2026 | 3T2026 | 3T2026
+capacidade-rececao-rnd.csv;potencia_de_ligacao_ligado_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;Potência de Ligação-Comprometido [MVA] (Previsão);empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;potencia_de_ligacao_em_confirmacao_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (Previsão);empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;grupo_at_mva_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+capacidade-rececao-rnd.csv;data_previsao;empty;0;470;100.0;0;False;0;0;;;;0;0;;;;
+caracteristicas-da-rede.csv;Ano;numeric;437;0;0.0;1;False;437;0;2025.0;2025.0;2025.0;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+caracteristicas-da-rede.csv;Código da Instalação;text_or_date;437;0;0.0;398;False;0;437;;;;0;0;12.0;12.0;12.0;0409S5025200 | 1106S5275000 | 0502S5010400 | 0603S5005100 | 1114S5140100
+caracteristicas-da-rede.csv;Nome;text_or_date;437;0;0.0;398;False;0;437;;;;0;0;9.219679633867276;3.0;24.0;AÇOREIRA | AEROPORTO | ALCAINS | ALEGRIA | ALHANDRA
+caracteristicas-da-rede.csv;Distrito;text_or_date;437;0;0.0;18;False;0;437;;;;0;0;6.441647597254004;4.0;14.0;BRAGANÇA | LISBOA | CASTELO BRANCO | COIMBRA | LISBOA
+caracteristicas-da-rede.csv;Relação de transformação AT/MT [kV];mixed;437;0;0.0;11;False;28;409;6.0;30.0;14.321428571428571;0;0;4.82837528604119;1.0;6.0;60/30 | 60/10 | 15 | 60/15 | 10
+caracteristicas-da-rede.csv;Potência instalada [MVA];numeric;403;34;7.7803;36;False;403;0;0.0;126.0;43.425558312655085;0;1;4.0;3.0;5.0;20.0 | 80.0 | 63.0 | 31.5 | 40.0
+caracteristicas-da-rede.csv;Ponta [MW];numeric;403;34;7.7803;396;False;403;0;0.0;65.668;24.577253101736975;0;1;5.741935483870968;3.0;6.0;16.051 | 37.372 | 32.022 | 24.73 | 28.883
+caracteristicas-da-rede.csv;Potência de curto-circuito máxima AT [MVA];numeric;437;0;0.0;398;False;437;0;110.02;3119.0663719847475;1066.8521626593326;0;0;16.583524027459955;5.0;18.0;2125.507777290801 | 2197.5261265948698 | 499.50838662391465 | 1732.1182363278742 | 1148.449164998192
+caracteristicas-da-rede.csv;Potência de curto-circuito máxima MT [MVA];numeric;437;0;0.0;435;False;437;0;0.0;676.0415579368077;270.16837769483453;0;1;16.52173913043478;3.0;18.0;201.59744292670635 | 262.7097739414624 | 190.56592056532492 | 421.3709631673492 | 334.06150190558714
+caracteristicas-da-rede.csv;Potência de curto-circuito mínima AT [MVA];numeric;437;0;0.0;396;False;437;0;104.01992967753064;2666.8460700235178;691.5941121026104;0;0;16.215102974828376;5.0;18.0;1935.734162770088 | 1621.598487255999 | 477.5010085727224 | 957.5491942725052 | 786.613639627739
+caracteristicas-da-rede.csv;Potência de curto-circuito mínima MT [MVA];numeric;437;0;0.0;432;False;437;0;0.0;467.70351937987215;168.89205131287753;0;1;16.37299771167048;3.0;18.0;199.78255452497683 | 253.3405998155488 | 110.56052726920642 | 216.1432978894952 | 123.94090728978188
+caracteristicas-da-rede.csv;Corrente de curto-circuito para efeitos de dimensionamento do equipamento AT [kA];numeric;437;0;0.0;2;False;437;0;25.0;31.5;25.044622425629292;0;0;4.0;4.0;4.0;25.0 | 25.0 | 25.0 | 25.0 | 25.0
+caracteristicas-da-rede.csv;Corrente de curto-circuito para efeitos de dimensionamento do equipamento MT [kA];numeric;437;0;0.0;3;False;437;0;8.0;16.0;12.802059496567505;0;0;3.7734553775743707;3.0;4.0;8.0 | 16.0 | 12.5 | 16.0 | 16.0
+caracteristicas-da-rede.csv;Regime de Neutro MT;text_or_date;437;0;0.0;1;False;0;437;;;;0;0;2.0;2.0;2.0;b) | b) | b) | b) | b)
+caracteristicas-da-rede.csv;Classificação de Zonas;text_or_date;437;0;0.0;7;False;0;437;;;;0;0;3.5675057208237986;1.0;7.0;B, C | A, B | A, B, C | A | B, C
+carga-na-subestacao.csv;Ano;numeric;794;0;0.0;1;False;794;0;2025.0;2025.0;2025.0;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+carga-na-subestacao.csv;Código de Instalação;text_or_date;794;0;0.0;397;False;0;794;;;;0;0;12.0;12.0;12.0;0409S5025200 | 0101S5000600 | 0101S5000600 | 0613S5003800 | 1106S5200300
+carga-na-subestacao.csv;Nome;text_or_date;794;0;0.0;397;False;0;794;;;;0;0;9.193954659949622;3.0;24.0;AÇOREIRA | AGUEDA | AGUEDA | AGUIEIRA | ALAMEDA
+carga-na-subestacao.csv;Tensão;text_or_date;794;0;0.0;6;False;0;794;;;;0;0;5.246851385390428;5.0;8.0;60/30 | 60/15 | 60/15 | 60/15 | 60/10
+carga-na-subestacao.csv;Inverno/Verão;text_or_date;794;0;0.0;2;False;0;794;;;;0;0;6.0;5.0;7.0;Verão | Inverno | Verão | Inverno | Inverno
+carga-na-subestacao.csv;Carga Natural [MVA];numeric;794;0;0.0;787;False;794;0;2.141;65.668;22.215974811083118;0;0;5.722921914357682;3.0;6.0;16.051 | 39.014 | 33.601 | 9.639 | 26.471
+carga-na-subestacao.csv;Potência Instalada [MVA];numeric;794;0;0.0;36;False;794;0;5.0;126.0;43.26700251889169;0;0;4.0;3.0;5.0;20.0 | 63.0 | 63.0 | 20.0 | 40.0
+carga-na-subestacao.csv;Potência Garantida [MVA];numeric;794;0;0.0;141;False;794;0;-0.6999999999999993;126.0;34.11712846347607;2;0;4.438287153652393;3.0;19.0;10.0 | 53.55 | 48.825 | 10.0 | 30.0
+carga-na-subestacao.csv;Potência Não Garantida [MVA];numeric;794;0;0.0;115;False;794;0;0.0;31.7;9.149874055415617;0;79;6.648614609571789;3.0;18.0;10.0 | 9.450000000000005 | 14.174999999999995 | 10.0 | 10.0
+carga-na-subestacao.csv;Disponibilidade [MVA];numeric;794;0;0.0;654;False;794;0;0.0;86.90800000000002;12.519641057934509;0;137;9.045340050377833;3.0;18.0;0.0 | 14.535999999999994 | 15.224000000000004 | 0.3610000000000006 | 3.529
+carga-na-subestacao.csv;Carga Não Garantida [MVA];numeric;794;0;0.0;132;False;794;0;0.0;17.92;0.6824596977329975;0;662;4.654911838790932;3.0;18.0;6.050999999999998 | 0.0 | 0.0 | 0.0 | 0.0
+carga-na-subestacao.csv;Potência Instalada Não Garantida [MVA];numeric;794;0;0.0;231;False;794;0;0.0;26.265;8.442225440806046;0;82;7.5327455919395465;3.0;18.0;3.9490000000000016 | 9.450000000000005 | 14.174999999999995 | 10.0 | 10.0
+clientes-por-escalao-de-potencia.csv;Data;text_or_date;2346803;0;0.0;46;False;0;2346803;;;;0;0;7.0;7.0;7.0;2024-11 | 2024-11 | 2024-11 | 2024-11 | 2024-11
+clientes-por-escalao-de-potencia.csv;Ano;numeric;2346803;0;0.0;4;False;2346803;0;2023.0;2026.0;2024.4466749019837;0;0;4.0;4.0;4.0;2024 | 2024 | 2024 | 2024 | 2024
+clientes-por-escalao-de-potencia.csv;Mês;numeric;2346803;0;0.0;12;False;2346803;0;1.0;12.0;6.292383297618079;0;0;1.2171285787516037;1.0;2.0;11 | 11 | 11 | 11 | 11
+clientes-por-escalao-de-potencia.csv;Distrito;text_or_date;2346803;0;0.0;18;False;0;2346803;;;;0;0;7.043167236448905;4.0;16.0;Braga | Braga | Braga | Braga | Braga
+clientes-por-escalao-de-potencia.csv;Concelho;text_or_date;2346803;0;0.0;278;False;0;2346803;;;;0;0;10.033333858870984;4.0;27.0;Barcelos | Barcelos | Barcelos | Barcelos | Barcelos
+clientes-por-escalao-de-potencia.csv;Freguesia;text_or_date;2346803;0;0.0;2954;False;0;2346803;;;;0;0;15.656921778266007;2.0;114.0;Barcelinhos | Barqueiros | Barqueiros | Barqueiros | Barqueiros
+clientes-por-escalao-de-potencia.csv;Segmento de Potência Contratada (kVA);mixed;2346803;0;0.0;47;False;1585548;761255;1.15;41.4;13.136210067434101;0;0;5.227727252777502;3.0;13.0;]50 100] | 2.3 | 13.8 | 27.6 | ]0 10]
+clientes-por-escalao-de-potencia.csv;Número de Contratos;numeric;2346803;0;0.0;9612;False;2346803;0;1.0;18936.0;128.16688490682856;0;0;3.7063545597990117;3.0;7.0;7.0 | 5.0 | 46.0 | 2.0 | 12.0
+clientes-por-escalao-de-potencia.csv;Código Distrito;numeric;2346803;0;0.0;18;False;2346803;0;1.0;18.0;9.601677260511428;0;0;1.5156500140829887;1.0;2.0;3 | 3 | 3 | 3 | 3
+clientes-por-escalao-de-potencia.csv;Código Concelho;numeric;2346803;0;0.0;278;False;2346803;0;101.0;1824.0;968.4550961456927;0;0;3.5156500140829885;3.0;4.0;302 | 302 | 302 | 302 | 302
+clientes-por-escalao-de-potencia.csv;Código Freguesia;mixed;2346803;0;0.0;3184;False;2339561;7242;10103.0;182415.0;97069.25935164759;0;0;6.0;6.0;6.0;030213 | 030215 | 030215 | 030215 | 030215
+comunidades-de-energia.csv;Data;text_or_date;14050;0;0.0;52;False;0;14050;;;;0;0;7.0;7.0;7.0;2026-10 | 2026-10 | 2026-10 | 2026-10 | 2026-10
+comunidades-de-energia.csv;Ano;numeric;14050;0;0.0;5;False;14050;0;2022.0;2026.0;2025.3716725978647;0;0;4.0;4.0;4.0;2026 | 2026 | 2026 | 2026 | 2026
+comunidades-de-energia.csv;Mês;numeric;14050;0;0.0;12;False;14050;0;1.0;12.0;6.831316725978648;0;0;1.246761565836299;1.0;2.0;10 | 10 | 10 | 10 | 10
+comunidades-de-energia.csv;Distrito;text_or_date;14050;0;0.0;18;False;0;14050;;;;0;0;6.384697508896797;4.0;16.0;Braga | Braga | Braga | Braga | Braga
+comunidades-de-energia.csv;Concelho;text_or_date;14050;0;0.0;251;False;0;14050;;;;0;0;9.580569395017793;4.0;27.0;Barcelos | Cabeceiras de Basto | Braga | Braga | Barcelos
+comunidades-de-energia.csv;Tipo ACC/CER;text_or_date;14050;0;0.0;2;False;0;14050;;;;0;0;3.0;3.0;3.0;ACC | ACC | ACC | ACC | ACC
+comunidades-de-energia.csv;Contagem Tipo ACC/CER;numeric;14050;0;0.0;18;False;14050;0;1.0;21.0;1.7048398576512456;0;0;1.0041281138790035;1.0;2.0;1 | 1 | 10 | 2 | 1
+comunidades-de-energia.csv;Código Distrito;numeric;14050;0;0.0;18;False;14050;0;1.0;18.0;9.301992882562278;0;0;1.582135231316726;1.0;2.0;3 | 3 | 3 | 3 | 3
+comunidades-de-energia.csv;Código Concelho;numeric;14050;0;0.0;251;False;14050;0;101.0;1824.0;938.9814946619217;0;0;3.582135231316726;3.0;4.0;302 | 304 | 303 | 303 | 302
+comunidades-de-energia.csv;Código Freguesia;mixed;14050;0;0.0;1068;False;13994;56;10103.0;182415.0;94171.7635415178;0;0;6.0;6.0;6.0;030205 | 030413 | 030301 | 030319 | 030208
+consumo-total-nacional.csv;Data/Hora;text_or_date;137581;4;0.0029;>=50000;True;0;137581;;;;0;0;25.0;25.0;25.0;2025-02-03T12:00:00+00:00 | 2025-02-04T00:00:00+00:00 | 2025-02-04T09:45:00+00:00 | 2025-02-04T11:15:00+00:00 | 2025-02-04T23:45:00+00:00
+consumo-total-nacional.csv;Dia;numeric;137585;0;0.0;31;False;137585;0;1.0;31.0;15.689261183995349;0;0;1.7020532761565577;1.0;2.0;3 | 4 | 4 | 4 | 4
+consumo-total-nacional.csv;Mês;numeric;137585;0;0.0;12;False;137585;0;1.0;12.0;6.417763564342043;0;0;1.2373587236980776;1.0;2.0;2 | 2 | 2 | 2 | 2
+consumo-total-nacional.csv;Ano;numeric;137585;0;0.0;4;False;137585;0;2023.0;2026.0;2024.4710542573682;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+consumo-total-nacional.csv;Data;text_or_date;137585;0;0.0;1435;False;0;137585;;;;0;0;10.0;10.0;10.0;2025-02-03 | 2025-02-04 | 2025-02-04 | 2025-02-04 | 2025-02-04
+consumo-total-nacional.csv;Hora;text_or_date;137585;0;0.0;100;False;0;137585;;;;0;0;5.0;5.0;5.0;12:00 | 00:00 | 09:45 | 11:15 | 23:45
+consumo-total-nacional.csv;Baixa Tensão (kWh);numeric;137585;0;0.0;>=50000;True;137585;0;0.0;1732348.221582;760685.1565720488;0;16;13.008591052803721;3.0;14.0;957764.875276 | 897825.324576 | 991907.158148 | 965987.660575 | 949056.623135
+consumo-total-nacional.csv;Média Tensão (kWh);numeric;137585;0;0.0;>=50000;True;137585;0;0.0;763494.0405;456706.942371575;0;16;10.888330850019988;3.0;12.0;558579.2719 | 429093.5968 | 669377.7005 | 604572.6037 | 443426.8258
+consumo-total-nacional.csv;Alta Tensão (kWh);numeric;137585;0;0.0;>=50000;True;137585;0;0.0;254479.354;199514.1804565767;0;16;10.885895991568848;3.0;12.0;200210.2351 | 221150.6242 | 212855.9027 | 197265.6796 | 216084.9507
+consumo-total-nacional.csv;Muito Alta Tensão (kWh);numeric;137585;0;0.0;>=50000;True;137585;0;0.0;120596.4028;71941.07838057345;0;30;9.901588109168877;3.0;11.0;91159.7598 | 68033.4554 | 93168.2737 | 73685.0998 | 98528.7859
+consumo-total-nacional.csv;Total (kWh);numeric;137585;0;0.0;>=50000;True;137585;0;0.0;2569203.4892450003;1488847.3577807741;0;16;14.696594832285497;3.0;18.0;1807714.142076 | 1616103.000976 | 1967309.035048 | 1841511.043675 | 1707097.185535
+consumos-faturados-por-periodo-de-consumo-ea-por-setor-atividade.csv;Ano;numeric;36;0;0.0;2;False;36;0;2025.0;2026.0;2025.5;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+consumos-faturados-por-periodo-de-consumo-ea-por-setor-atividade.csv;Atividade;text_or_date;36;0;0.0;18;False;0;36;;;;0;0;28.61111111111111;7.0;56.0;Borracha e matérias plásticas | Componentes eletrónicos e equipamento elétrico | Madeira e cortiça | Produtos metálicos | Vestuário e curtumes
+consumos-faturados-por-periodo-de-consumo-ea-por-setor-atividade.csv;Quantidade de CPEs;numeric;36;0;0.0;35;False;36;0;24.0;6008.0;962.7777777777778;0;0;5.055555555555555;4.0;6.0;964.0 | 194.0 | 1415.0 | 702.0 | 373.0
+consumos-faturados-por-periodo-de-consumo-ea-por-setor-atividade.csv;Consumo (GWh);numeric;36;0;0.0;36;False;36;0;2.110903619;2052.302991;544.2692429689166;0;0;11.305555555555555;8.0;16.0;1140.910741 | 211.06588 | 607.414275 | 193.037817 | 42.02551
+consumos-faturados-por-periodo-de-consumo-ea-por-setor-atividade.csv;Consumo/CAE (GWh);numeric;36;0;0.0;36;False;36;0;0.032982869046875;7.435880402173913;1.0195421462944672;0;0;17.36111111111111;10.0;18.0;1.1835173661825724 | 1.0879684536082477 | 0.4292680388692579 | 0.2749826452991453 | 0.112668927613941
+consumos-faturados-por-periodo-tarifario.csv;Data;text_or_date;103760;0;0.0;36;False;0;103760;;;;0;0;7.0;7.0;7.0;2024-11 | 2024-12 | 2024-01 | 2024-02 | 2024-03
+consumos-faturados-por-periodo-tarifario.csv;Ano;numeric;103760;0;0.0;3;False;103760;0;2023.0;2025.0;2024.0000771010023;0;0;4.0;4.0;4.0;2024 | 2024 | 2024 | 2024 | 2024
+consumos-faturados-por-periodo-tarifario.csv;Mês;numeric;103760;0;0.0;12;False;103760;0;1.0;12.0;6.500424055512721;0;0;1.2500578257517347;1.0;2.0;11 | 12 | 1 | 2 | 3
+consumos-faturados-por-periodo-tarifario.csv;Distrito;text_or_date;103760;0;0.0;18;False;0;103760;;;;0;0;7.259791827293755;4.0;16.0;Bragança | Bragança | Bragança | Bragança | Bragança
+consumos-faturados-por-periodo-tarifario.csv;Concelho;text_or_date;103760;0;0.0;278;False;0;103760;;;;0;0;10.163868542791056;4.0;27.0;Vinhais | Vinhais | Vinhais | Vinhais | Vinhais
+consumos-faturados-por-periodo-tarifario.csv;Freguesia;text_or_date;103760;0;0.0;2714;False;0;103760;;;;0;0;15.116644178874326;2.0;114.0;Vilar de Peregrinos | Vilar de Peregrinos | Vilar Seco de Lomba | Vilar Seco de Lomba | Vilar Seco de Lomba
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Simples (kWh);numeric;103615;145;0.1397;>=50000;True;103615;0;-106.0;15677205.388;424016.5645744246;4;1;9.54879119818559;3.0;12.0;16363.806 | 20640.152 | 21691.624 | 19805.776 | 21025.063
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Vazio (kWh);numeric;103754;6;0.0058;>=50000;True;103754;0;-991.114;27469401.865;261832.84177453403;2;0;9.002997474796153;5.0;16.0;2126.718 | 2246.9 | 1985.406 | 1846.187 | 1926.053
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Fora de Vazio (kWh);numeric;103145;615;0.5927;>=50000;True;103145;0;-429.097;5394433.16;34302.57956911145;12;2;8.320267584468466;3.0;16.0;441.0 | 467.967 | 1173.065 | 1081.314 | 1185.459
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Super Vazio (kWh);numeric;89973;13787;13.2874;>=50000;True;89973;0;-576.6;14034810.547;130474.71068597246;1;36;8.320273859935758;3.0;16.0;19244.539 | 19055.735 | 13684.266 | 15805.042 | 14891.216
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Ponta (kWh);numeric;102967;793;0.7643;>=50000;True;102967;0;-1201.915;10549711.304;116771.37702350268;2;20;8.447376343877165;3.0;16.0;501.971 | 530.833 | 284.027 | 225.887 | 154.537
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Cheias (kWh);numeric;103419;341;0.3286;>=50000;True;103419;0;-3146.057;34751170.865;405696.5333811968;2;0;8.982633752018488;3.0;16.0;1326.277 | 1357.867 | 329.27 | 302.482 | 324.506
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Total (kWh);numeric;103760;0;0.0;>=50000;True;103760;0;-6021.686;81282254.28;1352721.1823611024;5;1;9.862875867386276;3.0;16.0;20759.772 | 25243.719 | 25463.392 | 23261.646 | 24615.618
+consumos-faturados-por-periodo-tarifario.csv;Código Distrito;numeric;103760;0;0.0;18;False;103760;0;1.0;18.0;9.712230146491905;0;0;1.497532767925983;1.0;2.0;4 | 4 | 4 | 4 | 4
+consumos-faturados-por-periodo-tarifario.csv;Código Concelho;numeric;103760;0;0.0;278;False;103760;0;101.0;1824.0;979.358297995374;0;0;3.497532767925983;3.0;4.0;412 | 412 | 412 | 412 | 412
+consumos-faturados-por-periodo-tarifario.csv;Código Freguesia;mixed;103760;0;0.0;2890;False;103472;288;10103.0;182415.0;98141.92374748725;0;0;6.0;6.0;6.0;041233 | 041233 | 041234 | 041234 | 041234
+consumos_horario_codigo_postal.csv;Data/Hora;text_or_date;3727439;0;0.0;8015;False;0;3727439;;;;0;0;25.0;25.0;25.0;2023-09-30T23:00:00+01:00 | 2023-09-30T23:00:00+01:00 | 2023-09-30T23:00:00+01:00 | 2023-09-30T23:00:00+01:00 | 2023-09-30T23:00:00+01:00
+consumos_horario_codigo_postal.csv;Data;text_or_date;3727439;0;0.0;334;False;0;3727439;;;;0;0;10.0;10.0;10.0;2023-09-30 | 2023-09-30 | 2023-09-30 | 2023-09-30 | 2023-09-30
+consumos_horario_codigo_postal.csv;Hora;text_or_date;3727439;0;0.0;24;False;0;3727439;;;;0;0;5.0;5.0;5.0;23:00 | 23:00 | 23:00 | 23:00 | 23:00
+consumos_horario_codigo_postal.csv;Código Postal;mixed;3727439;0;0.0;465;False;3719423;8016;1000.0;8970.0;4413.8556881000095;0;0;4.0043010764227125;4.0;6.0;3350 | 2835 | 8365 | 3505 | 2500
+consumos_horario_codigo_postal.csv;Energia ativa (kWh);numeric;3727439;0;0.0;>=50000;True;3727439;0;-3198304.4498184985;150878.9964921245;10057.957441305281;15;0;17.279296052866325;3.0;19.0;1650.1361227196642 | 6052.514492446608 | 7374.89668455756 | 4317.251693871682 | 11986.034115013985
+consumos_horario_codigo_postal.csv;Dia da Semana;text_or_date;3727439;0;0.0;7;False;0;3727439;;;;0;0;5.994011706160718;5.0;7.0;Sábado | Sábado | Sábado | Sábado | Sábado
+consumoshorariocodigopostal1000a2000.csv;Data/Hora;text_or_date;3886862;0;0.0;696;False;0;3886862;;;;0;0;25.0;25.0;25.0;2024-02-29T20:00:00+00:00 | 2024-02-14T23:00:00+00:00 | 2024-02-19T08:00:00+00:00 | 2024-02-21T22:00:00+00:00 | 2024-02-24T10:00:00+00:00
+consumoshorariocodigopostal1000a2000.csv;Código Postal;text_or_date;3886862;0;0.0;5844;False;0;3886862;;;;0;0;8.0;8.0;8.0;1750-399 | 1700-146 | 1070-026 | 1600-057 | 1050-048
+consumoshorariocodigopostal1000a2000.csv;Energia ativa (kWh);numeric;3886862;0;0.0;>=50000;True;3886862;0;-4294937.520129722;18665.009808058123;72.95926071478692;1;0;15.794984231495741;3.0;18.0;119.7214544382708 | 43.62731022491667 | 251.2389938855312 | 54.61172994429148 | 64.65386263699293
+consumoshorariocodigopostal1000a2000.csv;Data;text_or_date;3886862;0;0.0;29;False;0;3886862;;;;0;0;10.0;10.0;10.0;2024-02-29 | 2024-02-14 | 2024-02-19 | 2024-02-21 | 2024-02-24
+consumoshorariocodigopostal1000a2000.csv;Hora;text_or_date;3886862;0;0.0;24;False;0;3886862;;;;0;0;5.0;5.0;5.0;20:00 | 23:00 | 08:00 | 22:00 | 10:00
+consumoshorariocodigopostal1000a2000.csv;Código Postal 4 Dígitos;numeric;3886862;0;0.0;24;False;3886862;0;1000.0;2000.0;1444.0966839059374;0;0;4.0;4.0;4.0;1750 | 1700 | 1070 | 1600 | 1050
+consumoshorariocodigopostal1000a2000.csv;Código Postal 3 Dígitos;numeric;3886862;0;0.0;888;False;3886862;0;1.0;929.0;268.6376943663037;0;0;2.7374113102034494;1.0;3.0;399 | 146 | 26 | 57 | 48
+consumoshorariocodigopostal2001a2500.csv;Data/Hora;text_or_date;3863214;0;0.0;696;False;0;3863214;;;;0;0;25.0;25.0;25.0;2024-02-17T08:00:00+00:00 | 2024-02-17T10:00:00+00:00 | 2024-02-20T17:00:00+00:00 | 2024-02-21T03:00:00+00:00 | 2024-02-24T15:00:00+00:00
+consumoshorariocodigopostal2001a2500.csv;Código Postal;text_or_date;3863214;0;0.0;5847;False;0;3863214;;;;0;0;8.0;8.0;8.0;2500-857 | 2200-707 | 2435-351 | 2005-282 | 2435-351
+consumoshorariocodigopostal2001a2500.csv;Energia ativa (kWh);numeric;3863214;0;0.0;>=50000;True;3863214;0;0.1314961253292304;13445.93147511618;87.97727541521508;0;0;14.022158751754368;3.0;18.0;45.188 | 9.663231763872018 | 38.44880018146456 | 39.49 | 55.96741806578737
+consumoshorariocodigopostal2001a2500.csv;Data;text_or_date;3863214;0;0.0;29;False;0;3863214;;;;0;0;10.0;10.0;10.0;2024-02-17 | 2024-02-17 | 2024-02-20 | 2024-02-21 | 2024-02-24
+consumoshorariocodigopostal2001a2500.csv;Hora;text_or_date;3863214;0;0.0;24;False;0;3863214;;;;0;0;5.0;5.0;5.0;08:00 | 10:00 | 17:00 | 03:00 | 15:00
+consumoshorariocodigopostal2001a2500.csv;Código Postal 4 Dígitos;numeric;3863214;0;0.0;45;False;3863214;0;2005.0;2500.0;2306.476736727502;0;0;4.0;4.0;4.0;2500 | 2200 | 2435 | 2005 | 2435
+consumoshorariocodigopostal2001a2500.csv;Código Postal 3 Dígitos;numeric;3863214;0;0.0;894;False;3863214;0;1.0;939.0;311.803009877268;0;0;2.7886003726430895;1.0;3.0;857 | 707 | 351 | 282 | 351
+consumoshorariocodigopostal2501a2695.csv;Data/Hora;text_or_date;4194133;0;0.0;696;False;0;4194133;;;;0;0;25.0;25.0;25.0;2024-02-05T07:00:00+00:00 | 2024-02-05T10:00:00+00:00 | 2024-02-05T13:00:00+00:00 | 2024-02-05T15:00:00+00:00 | 2024-02-05T18:00:00+00:00
+consumoshorariocodigopostal2501a2695.csv;Código Postal;text_or_date;4194133;0;0.0;6291;False;0;4194133;;;;0;0;8.0;8.0;8.0;2605-854 | 2615-055 | 2665-223 | 2600-627 | 2615-051
+consumoshorariocodigopostal2501a2695.csv;Energia ativa (kWh);numeric;4194133;0;0.0;>=50000;True;4194133;0;0.2695910747176616;21876.1000621354;72.11424194239896;0;0;14.455860603371423;3.0;18.0;10.522 | 70.2893837452047 | 33.3322670418042 | 45.320903987754455 | 28.94736662109004
+consumoshorariocodigopostal2501a2695.csv;Data;text_or_date;4194133;0;0.0;29;False;0;4194133;;;;0;0;10.0;10.0;10.0;2024-02-05 | 2024-02-05 | 2024-02-05 | 2024-02-05 | 2024-02-05
+consumoshorariocodigopostal2501a2695.csv;Hora;text_or_date;4194133;0;0.0;24;False;0;4194133;;;;0;0;5.0;5.0;5.0;07:00 | 10:00 | 13:00 | 15:00 | 18:00
+consumoshorariocodigopostal2501a2695.csv;Código Postal 4 Dígitos;numeric;4194133;0;0.0;30;False;4194133;0;2510.0;2695.0;2620.929503189336;0;0;4.0;4.0;4.0;2605 | 2615 | 2665 | 2600 | 2615
+consumoshorariocodigopostal2501a2695.csv;Código Postal 3 Dígitos;numeric;4194133;0;0.0;888;False;4194133;0;1.0;935.0;348.8812677137325;0;0;2.834439441953796;1.0;3.0;854 | 55 | 223 | 627 | 51
+consumoshorariocodigopostal2696a2820.csv;Data/Hora;text_or_date;4203581;0;0.0;696;False;0;4203581;;;;0;0;25.0;25.0;25.0;2024-02-07T00:00:00+00:00 | 2024-02-07T07:00:00+00:00 | 2024-02-07T15:00:00+00:00 | 2024-02-07T15:00:00+00:00 | 2024-02-07T17:00:00+00:00
+consumoshorariocodigopostal2696a2820.csv;Código Postal;text_or_date;4203581;0;0.0;6303;False;0;4203581;;;;0;0;8.0;8.0;8.0;2800-668 | 2820-023 | 2810-215 | 2790-214 | 2790-065
+consumoshorariocodigopostal2696a2820.csv;Energia ativa (kWh);numeric;4203581;0;0.0;>=50000;True;4203581;0;0.0536444595920591;7867.169259687621;59.063960259647864;0;0;15.257653177136351;3.0;18.0;30.54706162237347 | 39.55173355664834 | 53.62017216557548 | 36.56767465660472 | 51.69831957134021
+consumoshorariocodigopostal2696a2820.csv;Data;text_or_date;4203581;0;0.0;29;False;0;4203581;;;;0;0;10.0;10.0;10.0;2024-02-07 | 2024-02-07 | 2024-02-07 | 2024-02-07 | 2024-02-07
+consumoshorariocodigopostal2696a2820.csv;Hora;text_or_date;4203581;0;0.0;24;False;0;4203581;;;;0;0;5.0;5.0;5.0;00:00 | 07:00 | 15:00 | 15:00 | 17:00
+consumoshorariocodigopostal2696a2820.csv;Código Postal 4 Dígitos;numeric;4203581;0;0.0;25;False;4203581;0;2700.0;2820.0;2756.058768702209;0;0;4.0;4.0;4.0;2800 | 2820 | 2810 | 2790 | 2790
+consumoshorariocodigopostal2696a2820.csv;Código Postal 3 Dígitos;numeric;4203581;0;0.0;906;False;4203581;0;1.0;971.0;327.7645486074849;0;0;2.784608646770456;1.0;3.0;668 | 23 | 215 | 214 | 65
+consumoshorariocodigopostal2821a3080.csv;Data/Hora;text_or_date;4211342;0;0.0;696;False;0;4211342;;;;0;0;25.0;25.0;25.0;2024-02-10T21:00:00+00:00 | 2024-02-10T22:00:00+00:00 | 2024-02-11T21:00:00+00:00 | 2024-02-12T19:00:00+00:00 | 2024-02-13T15:00:00+00:00
+consumoshorariocodigopostal2821a3080.csv;Código Postal;text_or_date;4211342;0;0.0;6373;False;0;4211342;;;;0;0;8.0;8.0;8.0;2860-561 | 2900-413 | 3000-442 | 2985-216 | 2900-505
+consumoshorariocodigopostal2821a3080.csv;Energia ativa (kWh);numeric;4211342;0;0.0;>=50000;True;4211342;0;0.2183137641701744;134024.63846871792;86.00175100518511;0;0;13.089236637632375;3.0;18.0;26.070000000000004 | 19.915130825443697 | 37.2 | 51.266000000000005 | 45.088
+consumoshorariocodigopostal2821a3080.csv;Data;text_or_date;4211342;0;0.0;29;False;0;4211342;;;;0;0;10.0;10.0;10.0;2024-02-10 | 2024-02-10 | 2024-02-11 | 2024-02-12 | 2024-02-13
+consumoshorariocodigopostal2821a3080.csv;Hora;text_or_date;4211342;0;0.0;24;False;0;4211342;;;;0;0;5.0;5.0;5.0;21:00 | 22:00 | 21:00 | 19:00 | 15:00
+consumoshorariocodigopostal2821a3080.csv;Código Postal 4 Dígitos;numeric;4211342;0;0.0;29;False;4211342;0;2825.0;3080.0;2928.29862428651;0;0;4.0;4.0;4.0;2860 | 2900 | 3000 | 2985 | 2900
+consumoshorariocodigopostal2821a3080.csv;Código Postal 3 Dígitos;numeric;4211342;0;0.0;898;False;4211342;0;1.0;931.0;337.59220671225467;0;0;2.808403592014137;1.0;3.0;561 | 413 | 442 | 216 | 505
+consumoshorariocodigopostal3081a3780.csv;Data/Hora;text_or_date;4087201;0;0.0;696;False;0;4087201;;;;0;0;25.0;25.0;25.0;2024-02-28T12:00:00+00:00 | 2024-02-05T17:00:00+00:00 | 2024-02-08T17:00:00+00:00 | 2024-02-09T23:00:00+00:00 | 2024-02-11T23:00:00+00:00
+consumoshorariocodigopostal3081a3780.csv;Código Postal;text_or_date;4087201;0;0.0;6245;False;0;4087201;;;;0;0;8.0;8.0;8.0;3450-113 | 3560-135 | 3700-019 | 3250-213 | 3130-255
+consumoshorariocodigopostal3081a3780.csv;Energia ativa (kWh);numeric;4087201;0;0.0;>=50000;True;4087201;0;-117.8376044788556;48012.64631820873;86.95508788192114;7;0;15.295051797061118;3.0;19.0;94.9806850603206 | 49.95663059535211 | 79.18032818594655 | 31.586 | 72.81159467952376
+consumoshorariocodigopostal3081a3780.csv;Data;text_or_date;4087201;0;0.0;29;False;0;4087201;;;;0;0;10.0;10.0;10.0;2024-02-28 | 2024-02-05 | 2024-02-08 | 2024-02-09 | 2024-02-11
+consumoshorariocodigopostal3081a3780.csv;Hora;text_or_date;4087201;0;0.0;24;False;0;4087201;;;;0;0;5.0;5.0;5.0;12:00 | 17:00 | 17:00 | 23:00 | 23:00
+consumoshorariocodigopostal3081a3780.csv;Código Postal 4 Dígitos;numeric;4087201;0;0.0;55;False;4087201;0;3090.0;3780.0;3467.0974439475817;0;0;4.0;4.0;4.0;3450 | 3560 | 3700 | 3250 | 3130
+consumoshorariocodigopostal3081a3780.csv;Código Postal 3 Dígitos;numeric;4087201;0;0.0;904;False;4087201;0;1.0;947.0;306.56446306408714;0;0;2.779196080642963;1.0;3.0;113 | 135 | 19 | 213 | 255
+consumoshorariocodigopostal3781a4420.csv;Data/Hora;text_or_date;4082326;0;0.0;696;False;0;4082326;;;;0;0;25.0;25.0;25.0;2024-02-10T21:00:00+00:00 | 2024-02-11T06:00:00+00:00 | 2024-02-11T06:00:00+00:00 | 2024-02-12T03:00:00+00:00 | 2024-02-12T06:00:00+00:00
+consumoshorariocodigopostal3781a4420.csv;Código Postal;text_or_date;4082326;0;0.0;6151;False;0;4082326;;;;0;0;8.0;8.0;8.0;4000-315 | 4050-638 | 4250-368 | 4200-192 | 4415-182
+consumoshorariocodigopostal3781a4420.csv;Energia ativa (kWh);numeric;4082326;0;0.0;>=50000;True;4082326;0;0.174;21451.75918645437;91.23904672416897;0;0;14.332487165405214;3.0;18.0;75.90454192577216 | 12.536 | 920.4114655066528 | 58.29869282132054 | 26.351675002489063
+consumoshorariocodigopostal3781a4420.csv;Data;text_or_date;4082326;0;0.0;29;False;0;4082326;;;;0;0;10.0;10.0;10.0;2024-02-10 | 2024-02-11 | 2024-02-11 | 2024-02-12 | 2024-02-12
+consumoshorariocodigopostal3781a4420.csv;Hora;text_or_date;4082326;0;0.0;24;False;0;4082326;;;;0;0;5.0;5.0;5.0;21:00 | 06:00 | 06:00 | 03:00 | 06:00
+consumoshorariocodigopostal3781a4420.csv;Código Postal 4 Dígitos;numeric;4082326;0;0.0;24;False;4082326;0;3800.0;4420.0;4116.3557400854315;0;0;4.0;4.0;4.0;4000 | 4050 | 4250 | 4200 | 4415
+consumoshorariocodigopostal3781a4420.csv;Código Postal 3 Dígitos;numeric;4082326;0;0.0;934;False;4082326;0;1.0;957.0;344.59538483697776;0;0;2.8275206340698906;1.0;3.0;315 | 638 | 368 | 192 | 182
+consumoshorariocodigopostal4421a4550.csv;Data/Hora;text_or_date;4232202;0;0.0;696;False;0;4232202;;;;0;0;25.0;25.0;25.0;2024-02-25T15:00:00+00:00 | 2024-02-26T03:00:00+00:00 | 2024-02-11T17:00:00+00:00 | 2024-02-13T03:00:00+00:00 | 2024-02-01T11:00:00+00:00
+consumoshorariocodigopostal4421a4550.csv;Código Postal;text_or_date;4232202;0;0.0;6380;False;0;4232202;;;;0;0;8.0;8.0;8.0;4450-199 | 4460-004 | 4535-085 | 4490-457 | 4425-661
+consumoshorariocodigopostal4421a4550.csv;Energia ativa (kWh);numeric;4232202;0;0.0;>=50000;True;4232202;0;0.1865965221631408;102341.266;89.64097814279368;0;0;14.926104897639574;3.0;18.0;22.792 | 23.7594214874296 | 30.60095976080882 | 9.453246653712112 | 35.39993059842433
+consumoshorariocodigopostal4421a4550.csv;Data;text_or_date;4232202;0;0.0;29;False;0;4232202;;;;0;0;10.0;10.0;10.0;2024-02-25 | 2024-02-26 | 2024-02-11 | 2024-02-13 | 2024-02-01
+consumoshorariocodigopostal4421a4550.csv;Hora;text_or_date;4232202;0;0.0;24;False;0;4232202;;;;0;0;5.0;5.0;5.0;15:00 | 03:00 | 17:00 | 03:00 | 11:00
+consumoshorariocodigopostal4421a4550.csv;Código Postal 4 Dígitos;numeric;4232202;0;0.0;24;False;4232202;0;4425.0;4550.0;4473.460464552495;0;0;4.0;4.0;4.0;4450 | 4460 | 4535 | 4490 | 4425
+consumoshorariocodigopostal4421a4550.csv;Código Postal 3 Dígitos;numeric;4232202;0;0.0;921;False;4232202;0;1.0;964.0;383.73808858839914;0;0;2.841875931252809;1.0;3.0;199 | 4 | 85 | 457 | 661
+consumoshorariocodigopostal4551a4770.csv;Data/Hora;text_or_date;4128058;0;0.0;696;False;0;4128058;;;;0;0;25.0;25.0;25.0;2024-02-11T03:00:00+00:00 | 2024-02-13T02:00:00+00:00 | 2024-02-18T03:00:00+00:00 | 2024-02-23T06:00:00+00:00 | 2024-02-23T10:00:00+00:00
+consumoshorariocodigopostal4551a4770.csv;Código Postal;text_or_date;4128058;0;0.0;6215;False;0;4128058;;;;0;0;8.0;8.0;8.0;4705-049 | 4720-147 | 4580-729 | 4700-876 | 4710-330
+consumoshorariocodigopostal4551a4770.csv;Energia ativa (kWh);numeric;4128058;0;0.0;>=50000;True;4128058;0;0.1;36364.05565627418;79.6568670313646;0;0;15.404736319111796;3.0;18.0;27.341527262568704 | 9.532342330677478 | 27.647439063080263 | 14.937905383084304 | 40.608
+consumoshorariocodigopostal4551a4770.csv;Data;text_or_date;4128058;0;0.0;29;False;0;4128058;;;;0;0;10.0;10.0;10.0;2024-02-11 | 2024-02-13 | 2024-02-18 | 2024-02-23 | 2024-02-23
+consumoshorariocodigopostal4551a4770.csv;Hora;text_or_date;4128058;0;0.0;24;False;0;4128058;;;;0;0;5.0;5.0;5.0;03:00 | 02:00 | 03:00 | 06:00 | 10:00
+consumoshorariocodigopostal4551a4770.csv;Código Postal 4 Dígitos;numeric;4128058;0;0.0;32;False;4128058;0;4560.0;4770.0;4674.406727085714;0;0;4.0;4.0;4.0;4705 | 4720 | 4580 | 4700 | 4710
+consumoshorariocodigopostal4551a4770.csv;Código Postal 3 Dígitos;numeric;4128058;0;0.0;910;False;4128058;0;1.0;971.0;368.90953760824095;0;0;2.8254116100112934;1.0;3.0;49 | 147 | 729 | 876 | 330
+consumoshorariocodigopostal4771a5200.csv;Data/Hora;text_or_date;4088805;0;0.0;696;False;0;4088805;;;;0;0;25.0;25.0;25.0;2024-02-26T16:00:00+00:00 | 2024-02-26T17:00:00+00:00 | 2024-02-27T13:00:00+00:00 | 2024-02-27T19:00:00+00:00 | 2024-02-27T21:00:00+00:00
+consumoshorariocodigopostal4771a5200.csv;Código Postal;text_or_date;4088805;0;0.0;6248;False;0;4088805;;;;0;0;8.0;8.0;8.0;4870-183 | 4780-210 | 4890-441 | 5070-050 | 4815-409
+consumoshorariocodigopostal4771a5200.csv;Energia ativa (kWh);numeric;4088805;0;0.0;>=50000;True;4088805;0;0.1158255120686464;33293.11089188316;71.29789974050426;0;0;14.964512125180828;3.0;18.0;20.476 | 34.14 | 23.11684705530705 | 218.7644846107081 | 13.489999999999998
+consumoshorariocodigopostal4771a5200.csv;Data;text_or_date;4088805;0;0.0;29;False;0;4088805;;;;0;0;10.0;10.0;10.0;2024-02-26 | 2024-02-26 | 2024-02-27 | 2024-02-27 | 2024-02-27
+consumoshorariocodigopostal4771a5200.csv;Hora;text_or_date;4088805;0;0.0;24;False;0;4088805;;;;0;0;5.0;5.0;5.0;16:00 | 17:00 | 13:00 | 19:00 | 21:00
+consumoshorariocodigopostal4771a5200.csv;Código Postal 4 Dígitos;numeric;4088805;0;0.0;50;False;4088805;0;4775.0;5200.0;4914.336660711381;0;0;4.0;4.0;4.0;4870 | 4780 | 4890 | 5070 | 4815
+consumoshorariocodigopostal4771a5200.csv;Código Postal 3 Dígitos;numeric;4088805;0;0.0;901;False;4088805;0;1.0;998.0;352.1544302063806;0;0;2.828989154532926;1.0;3.0;183 | 210 | 441 | 50 | 409
+consumoshorariocodigopostal5201a7400.csv;Data/Hora;text_or_date;4080405;0;0.0;696;False;0;4080405;;;;0;0;25.0;25.0;25.0;2024-02-16T03:00:00+00:00 | 2024-02-16T03:00:00+00:00 | 2024-02-16T08:00:00+00:00 | 2024-02-21T17:00:00+00:00 | 2024-02-23T16:00:00+00:00
+consumoshorariocodigopostal5201a7400.csv;Código Postal;text_or_date;4080405;0;0.0;6262;False;0;4080405;;;;0;0;8.0;8.0;8.0;5300-097 | 6150-421 | 5210-203 | 7160-254 | 6160-337
+consumoshorariocodigopostal5201a7400.csv;Energia ativa (kWh);numeric;4080405;0;0.0;>=50000;True;4080405;0;0.0780551566357967;28402.49136662948;67.17641641774435;0;0;15.052991308460802;3.0;18.0;14.963748999016598 | 156.80676196515435 | 25.216901905397084 | 49.3716418941143 | 64.4267138615132
+consumoshorariocodigopostal5201a7400.csv;Data;text_or_date;4080405;0;0.0;29;False;0;4080405;;;;0;0;10.0;10.0;10.0;2024-02-16 | 2024-02-16 | 2024-02-16 | 2024-02-21 | 2024-02-23
+consumoshorariocodigopostal5201a7400.csv;Hora;text_or_date;4080405;0;0.0;24;False;0;4080405;;;;0;0;5.0;5.0;5.0;03:00 | 03:00 | 08:00 | 17:00 | 16:00
+consumoshorariocodigopostal5201a7400.csv;Código Postal 4 Dígitos;numeric;4080405;0;0.0;72;False;4080405;0;5210.0;7400.0;6277.297507232738;0;0;4.0;4.0;4.0;5300 | 6150 | 5210 | 7160 | 6160
+consumoshorariocodigopostal5201a7400.csv;Código Postal 3 Dígitos;numeric;4080405;0;0.0;903;False;4080405;0;1.0;969.0;328.12305102067074;0;0;2.809574294708491;1.0;3.0;97 | 421 | 203 | 254 | 337
+consumoshorariocodigopostal7401a8970.csv;Data/Hora;text_or_date;3718788;0;0.0;696;False;0;3718788;;;;0;0;25.0;25.0;25.0;2024-02-23T02:00:00+00:00 | 2024-02-23T16:00:00+00:00 | 2024-02-24T02:00:00+00:00 | 2024-02-24T06:00:00+00:00 | 2024-02-26T21:00:00+00:00
+consumoshorariocodigopostal7401a8970.csv;Código Postal;text_or_date;3718788;0;0.0;5673;False;0;3718788;;;;0;0;8.0;8.0;8.0;8900-209 | 8600-740 | 7600-137 | 8550-297 | 8365-086
+consumoshorariocodigopostal7401a8970.csv;Energia ativa (kWh);numeric;3718788;0;0.0;>=50000;True;3718788;0;-48.43014738272724;42436.08351862049;94.98524152439171;1;0;15.058656207344974;3.0;18.0;108.87646409193856 | 38.4321424414471 | 12.584 | 24.831974945764777 | 30.85889046692075
+consumoshorariocodigopostal7401a8970.csv;Data;text_or_date;3718788;0;0.0;29;False;0;3718788;;;;0;0;10.0;10.0;10.0;2024-02-23 | 2024-02-23 | 2024-02-24 | 2024-02-24 | 2024-02-26
+consumoshorariocodigopostal7401a8970.csv;Hora;text_or_date;3718788;0;0.0;24;False;0;3718788;;;;0;0;5.0;5.0;5.0;02:00 | 16:00 | 02:00 | 06:00 | 21:00
+consumoshorariocodigopostal7401a8970.csv;Código Postal 4 Dígitos;numeric;3718788;0;0.0;54;False;3718788;0;7425.0;8970.0;8154.628955724284;0;0;4.0;4.0;4.0;8900 | 8600 | 7600 | 8550 | 8365
+consumoshorariocodigopostal7401a8970.csv;Código Postal 3 Dígitos;numeric;3718788;0;0.0;836;False;3718788;0;1.0;891.0;301.5319125478516;0;0;2.82087954462583;1.0;3.0;209 | 740 | 137 | 297 | 86
+consumoshorariocodigopostaloutros.csv;Data/Hora;text_or_date;696;0;0.0;696;False;0;696;;;;0;0;25.0;25.0;25.0;2024-02-14T12:00:00+00:00 | 2024-02-07T21:00:00+00:00 | 2024-02-07T14:00:00+00:00 | 2024-02-05T02:00:00+00:00 | 2024-02-05T03:00:00+00:00
+consumoshorariocodigopostaloutros.csv;Código Postal;text_or_date;696;0;0.0;1;False;0;696;;;;0;0;6.0;6.0;6.0;OUTROS | OUTROS | OUTROS | OUTROS | OUTROS
+consumoshorariocodigopostaloutros.csv;Energia ativa (kWh);numeric;696;0;0.0;696;False;696;0;-3245247.870344861;1655666.905052035;1214450.2027923407;2;0;17.487068965517242;15.0;18.0;1323165.9425903456 | 1457379.3082422144 | 1473399.0038745045 | 887414.1080935207 | 874264.4354450637
+consumoshorariocodigopostaloutros.csv;Data;text_or_date;696;0;0.0;29;False;0;696;;;;0;0;10.0;10.0;10.0;2024-02-14 | 2024-02-07 | 2024-02-07 | 2024-02-05 | 2024-02-05
+consumoshorariocodigopostaloutros.csv;Hora;text_or_date;696;0;0.0;24;False;0;696;;;;0;0;5.0;5.0;5.0;12:00 | 21:00 | 14:00 | 02:00 | 03:00
+dataset36_energia_injectada_rede.csv;Data;text_or_date;70430;0;0.0;36;False;0;70430;;;;0;0;7.0;7.0;7.0;2025-12 | 2025-12 | 2025-12 | 2025-12 | 2025-12
+dataset36_energia_injectada_rede.csv;Ano;numeric;70430;0;0.0;3;False;70430;0;2023.0;2025.0;2024.0054380235695;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+dataset36_energia_injectada_rede.csv;Mês;numeric;70430;0;0.0;12;False;70430;0;1.0;12.0;6.507752378247906;0;0;1.2507454209853754;1.0;2.0;12 | 12 | 12 | 12 | 12
+dataset36_energia_injectada_rede.csv;Distrito;text_or_date;70430;0;0.0;18;False;0;70430;;;;0;0;6.897685645321596;4.0;16.0;Viseu | Viseu | Santarém | Setúbal | Setúbal
+dataset36_energia_injectada_rede.csv;Concelho;text_or_date;70430;0;0.0;278;False;0;70430;;;;0;0;10.110634672724691;4.0;27.0;São João da Pesqueira | São Pedro do Sul | Sardoal | Seixal | Seixal
+dataset36_energia_injectada_rede.csv;Energia Injetada (kWh);numeric;70425;5;0.0071;>=50000;True;70425;0;0.0;368714500.0;1746596.5681908026;0;742;10.06031948881789;3.0;18.0;907.25 | 18304.443 | 6861.292 | 27327.25 | 153928.385
+dataset36_energia_injectada_rede.csv;Nível de Tensão;text_or_date;70430;0;0.0;4;False;0;70430;;;;0;0;2.0293482890813572;2.0;3.0;BT | MT | BT | BT | BT
+dataset36_energia_injectada_rede.csv;Fonte;text_or_date;70430;0;0.0;2;False;0;70430;;;;0;0;6.88260684367457;3.0;7.0;E-REDES | E-REDES | E-REDES | E-REDES | E-REDES
+dataset36_energia_injectada_rede.csv;Código Distrito;numeric;70430;0;0.0;18;False;70430;0;1.0;18.0;9.810151923896067;0;0;1.531918216669033;1.0;2.0;18 | 18 | 14 | 15 | 15
+dataset36_energia_injectada_rede.csv;Código Concelho;numeric;70430;0;0.0;278;False;70430;0;101.0;1824.0;989.6705807184438;0;0;3.531918216669033;3.0;4.0;1815 | 1816 | 1417 | 1510 | 1510
+dataset36_energia_injectada_rede.csv;Nome Distrito Concelho;text_or_date;70430;0;0.0;278;False;0;70430;;;;0;0;10.110634672724691;4.0;27.0;SAO JOAO DA PESQUEIRA | SAO PEDRO DO SUL | SARDOAL | SEIXAL | SEIXAL
+dataset36_energia_injectada_rede.csv;Auxiliar;numeric;70425;5;0.0071;>=50000;True;70425;0;0.0;125980394.0;743084.4529447964;0;742;9.970181043663471;3.0;18.0;907.25 | 18304.443 | 6861.292 | 27327.25 | 153928.385
+energia-injetada-na-rede-de-distribuicao.csv;Data/Hora;text_or_date;137677;4;0.0029;>=50000;True;0;137677;;;;0;0;25.0;25.0;25.0;2023-01-01T00:00:00+00:00 | 2023-01-01T00:15:00+00:00 | 2023-01-01T00:30:00+00:00 | 2023-01-01T00:45:00+00:00 | 2023-01-01T01:00:00+00:00
+energia-injetada-na-rede-de-distribuicao.csv;Dia;numeric;137681;0;0.0;31;False;137681;0;1.0;31.0;15.688090586210153;0;0;1.702261023670659;1.0;2.0;1 | 1 | 1 | 1 | 1
+energia-injetada-na-rede-de-distribuicao.csv;Mês;numeric;137681;0;0.0;12;False;137681;0;1.0;12.0;6.420261328723644;0;0;1.2378904859784574;1.0;2.0;1 | 1 | 1 | 1 | 1
+energia-injetada-na-rede-de-distribuicao.csv;Ano;numeric;137681;0;0.0;4;False;137681;0;2023.0;2026.0;2024.471423072174;0;0;4.0;4.0;4.0;2023 | 2023 | 2023 | 2023 | 2023
+energia-injetada-na-rede-de-distribuicao.csv;Data;text_or_date;137681;0;0.0;1435;False;0;137681;;;;0;0;10.0;10.0;10.0;2023-01-01 | 2023-01-01 | 2023-01-01 | 2023-01-01 | 2023-01-01
+energia-injetada-na-rede-de-distribuicao.csv;Hora;text_or_date;137681;0;0.0;100;False;0;137681;;;;0;0;5.0;5.0;5.0;00:00 | 00:15 | 00:30 | 00:45 | 01:00
+energia-injetada-na-rede-de-distribuicao.csv;Cogeração (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;102841.0;39523.714895301455;0;21;7.305706669765618;3.0;9.0;0.75 | 0.25 | 0.5 | 0.75 | 0.25
+energia-injetada-na-rede-de-distribuicao.csv;Eólica (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;1238477.5;340432.4532833579;0;51;8.348784509118905;3.0;11.0;829883.5 | 844318.75 | 850008.5 | 851602.0 | 858150.25
+energia-injetada-na-rede-de-distribuicao.csv;Fotovoltaica (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;50510.5;9538.35468401595;0;41466;5.296569606554281;3.0;8.0;0.25 | 0.0 | 0.0 | 0.0 | 0.25
+energia-injetada-na-rede-de-distribuicao.csv;Hídrica (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;75299.25;21226.259810721887;0;42;7.081848621087877;3.0;8.0;51521.75 | 51617.5 | 51633.25 | 51486.75 | 51575.75
+energia-injetada-na-rede-de-distribuicao.csv;Outras Tecnologias (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;144804.80500599998;61119.483618836406;0;16;12.081797778923743;3.0;18.0;59767.5 | 59892.25 | 60445.75 | 59895.75 | 60743.75
+energia-injetada-na-rede-de-distribuicao.csv;Rede Distribuição (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;1466503.389;471840.2662922336;0;16;9.413303215403722;3.0;18.0;941173.75 | 955828.75 | 962088.0 | 962985.25 | 970470.25
+energia-produzida-total-nacional.csv;Data/Hora;text_or_date;137677;4;0.0029;>=50000;True;0;137677;;;;0;0;25.0;25.0;25.0;2023-01-01T00:00:00+00:00 | 2023-01-01T00:15:00+00:00 | 2023-01-01T00:30:00+00:00 | 2023-01-01T00:45:00+00:00 | 2023-01-01T01:00:00+00:00
+energia-produzida-total-nacional.csv;Dia;numeric;137681;0;0.0;31;False;137681;0;1.0;31.0;15.688090586210153;0;0;1.702261023670659;1.0;2.0;1 | 1 | 1 | 1 | 1
+energia-produzida-total-nacional.csv;Mês;numeric;137681;0;0.0;12;False;137681;0;1.0;12.0;6.420261328723644;0;0;1.2378904859784574;1.0;2.0;1 | 1 | 1 | 1 | 1
+energia-produzida-total-nacional.csv;Ano;numeric;137681;0;0.0;4;False;137681;0;2023.0;2026.0;2024.471423072174;0;0;4.0;4.0;4.0;2023 | 2023 | 2023 | 2023 | 2023
+energia-produzida-total-nacional.csv;Data;text_or_date;137681;0;0.0;1435;False;0;137681;;;;0;0;10.0;10.0;10.0;2023-01-01 | 2023-01-01 | 2023-01-01 | 2023-01-01 | 2023-01-01
+energia-produzida-total-nacional.csv;Hora;text_or_date;137681;0;0.0;100;False;0;137681;;;;0;0;5.0;5.0;5.0;00:00 | 00:15 | 00:30 | 00:45 | 01:00
+energia-produzida-total-nacional.csv;Mercado (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;-226762.0;2178261.0;1018181.7778851113;457;16;8.53403156572076;3.0;9.0;227797.0 | 191487.0 | 177475.0 | 171161.0 | 159417.0
+energia-produzida-total-nacional.csv;Regime Especial (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;1466503.389;471833.2683822097;0;16;9.393053507746167;3.0;14.0;941173.75 | 955828.75 | 962088.0 | 962985.25 | 970470.25
+energia-produzida-total-nacional.csv;Total (kWh);numeric;137681;0;0.0;>=50000;True;137681;0;0.0;2569203.5;1490015.0462673209;0;16;10.426856283728329;3.0;18.0;1168970.75 | 1147315.75 | 1139563.0 | 1134146.25 | 1129887.25
+energia_injectada_upac.csv;Data;text_or_date;20406;0;0.0;39;False;0;20406;;;;0;0;7.0;7.0;7.0;2023-06 | 2023-06 | 2023-06 | 2023-06 | 2023-06
+energia_injectada_upac.csv;Ano;numeric;20406;0;0.0;4;False;20406;0;2023.0;2026.0;2024.1771047731058;0;0;4.0;4.0;4.0;2023 | 2023 | 2023 | 2023 | 2023
+energia_injectada_upac.csv;Mês;numeric;20406;0;0.0;12;False;20406;0;1.0;12.0;6.180682152308145;0;0;1.2333627364500637;1.0;2.0;6 | 6 | 6 | 6 | 6
+energia_injectada_upac.csv;ano_mes;numeric;20406;0;0.0;39;False;20406;0;202301.0;202603.0;202423.89115946292;0;0;6.0;6.0;6.0;202306 | 202306 | 202306 | 202306 | 202306
+energia_injectada_upac.csv;Distrito;text_or_date;20367;39;0.1911;18;False;0;20367;;;;0;0;6.881720430107527;4.0;16.0;Beja | Viseu | Santarém | Portalegre | Coimbra
+energia_injectada_upac.csv;Concelho;text_or_date;20038;368;1.8034;278;False;0;20038;;;;0;0;10.127857071564028;4.0;27.0;Cuba | Castro daire | Cartaxo | Crato | Coimbra
+energia_injectada_upac.csv;Nível de Tensão;text_or_date;20406;0;0.0;2;False;0;20406;;;;0;0;6.062628638635696;5.0;7.0;BTN/BTE | MT/AT | BTN/BTE | BTN/BTE | BTN/BTE
+energia_injectada_upac.csv;Potência Instalada (kW);numeric;20406;0;0.0;14113;False;20406;0;21.86;47345.99;3091.770394001766;0;0;10.500882093501911;4.0;18.0;319.6899999999999 | 596.03 | 853.4299999999984 | 149.45999999999998 | 5571.600000000021
+energia_injectada_upac.csv;Número de Instalações;numeric;20406;0;0.0;2570;False;20406;0;3.0;6173.0;414.76105067137115;0;0;2.433009899049299;1.0;4.0;107 | 10 | 457 | 69 | 2525
+energia_injectada_upac.csv;Energia Injetada (kWh);numeric;20406;0;0.0;20244;False;20406;0;0.0;1963894.564;81146.64898319452;0;20;11.270753699892188;3.0;18.0;20908.893999999986 | 23306.25 | 47623.08899999999 | 6732.06899999999 | 273103.949
+energia_injectada_upac.csv;Código Distrito;mixed;20406;0;0.0;19;False;20367;39;1.0;18.0;9.800314233809594;0;0;2.0;2.0;2.0;02 | 18 | 14 | 12 | 06
+energia_injectada_upac.csv;Código Concelho;mixed;20367;39;0.1911;293;False;20038;329;101.0;1824.0;989.677862062082;0;0;4.032307163548878;4.0;6.0;0207 | 1803 | 1406 | 1206 | 0603
+energia_injectada_upac.csv;Código Freguesia;mixed;20406;0;0.0;294;False;20038;368;10100.0;182400.0;98967.7862062082;0;0;5.992355189650103;2.0;6.0;020700 | 180300 | 140600 | 120600 | 060300
+postos-transformacao-distribuicao.csv;Código de Instalação;text_or_date;72434;0;0.0;>=50000;True;0;72434;;;;0;0;12.0;12.0;12.0;0912D2027000 | 1411D2003200 | 1315D2013400 | 1116D1053400 | 0312D2028900
+postos-transformacao-distribuicao.csv;Distrito;text_or_date;72434;0;0.0;18;False;0;72434;;;;0;0;6.599262777148852;4.0;16.0;Guarda | Santarém | Porto | Lisboa | Braga
+postos-transformacao-distribuicao.csv;Concelho;text_or_date;72434;0;0.0;278;False;0;72434;;;;0;0;9.34573542811387;4.0;27.0;Seia | Ferreira do Zêzere | Valongo | Odivelas | Vila Nova de Famalicão
+postos-transformacao-distribuicao.csv;Coordenadas Geográficas;text_or_date;72434;0;0.0;>=50000;True;0;72434;;;;0;0;37.034431344396275;31.0;38.0;40.42316705443946, -7.713701524005279 | 39.72743588718645, -8.295516116752093 | 41.218662700857855, -8.547894342958541 | 38.778430277123434, -9.202670674818059 | 41.37018564065871, -8.426479623576384
+postos-transformacao-distribuicao.csv;Potência instalada [kVA];numeric;72434;0;0.0;89;False;72434;0;0.0;8000.0;303.6730678962918;0;429;2.8837976640804044;1.0;4.0;400 | 250 | 250 | 500 | 250
+postos-transformacao-distribuicao.csv;Nível de Utilização [%];text_or_date;72434;0;0.0;7;False;0;72434;;;;0;0;6.471518899964106;3.0;7.0;20%-39% | 20%-39% | 40%-59% | 0%-19% | 40%-59%
+postos-transformacao-distribuicao.csv;Tipo Construtivo;text_or_date;72434;0;0.0;10;False;0;72434;;;;0;0;17.440525167738908;9.0;34.0;Cabine pré-fabricada | Aéreo - AI | Cabine alta | Cabine metálica (monobloco) | Cabine baixa em edifício próprio
+postos-transformacao-distribuicao.csv;Potência Contratada [kVA];mixed;72434;0;0.0;34430;False;51018;21416;54.56;8152.32;812.5528315496491;0;0;5.30521578264351;3.0;7.0;N/D | 600.61 | 1152.60 | 360.98 | 1126.60
+postos-transformacao-distribuicao.csv;Número de Clientes;mixed;72434;0;0.0;839;False;51018;21416;20.0;1444.0;125.89980007056333;0;0;2.6136758980589225;2.0;4.0;<20 | 87 | 176 | 36 | 167
+postos-transformacao-distribuicao.csv;Potência Geração [kW];mixed;72434;0;0.0;1783;False;2007;70427;16.98;228.04;64.33280518186348;0;0;3.058439406908358;3.0;6.0;N/D | N/D | N/D | N/D | N/D
+postos-transformacao-distribuicao.csv;Número de Clientes Produtores;mixed;72434;0;0.0;62;False;2007;70427;20.0;113.0;28.102640757349278;0;0;2.9723058232321837;2.0;3.0;<20 | <20 | <20 | <20 | <20
+postos-transformacao-distribuicao.csv;Histograma de Utilização;text_or_date;69978;2456;3.3907;>=50000;True;0;69978;;;;0;0;103.38723598845351;93.0;140.0;"(0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;392.5;4163.75;3758.25;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0) | (0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;25.25;2473.5;4890.25;708.5;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0) | (0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;1.0;839.5;3428.0;2672.0;999.25;374.0;0.0;0.0;0.0;0.0;0.0;0.0) | (0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;8324.75;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0) | (0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.0;0.75;28.5;2550.75;3996.75;1530.75;199.0;0.0;0.0;0.0;0.0;0.0;0.0)"
+postos-transformacao-distribuicao.csv;CodDistrito;numeric;72434;0;0.0;18;False;72434;0;1.0;18.0;9.808184001988018;0;0;1.5821437446503024;1.0;2.0;9 | 14 | 13 | 11 | 3
+postos-transformacao-distribuicao.csv;CodDistritoConcelho;numeric;72434;0;0.0;278;False;72434;0;101.0;1824.0;989.4795261893586;0;0;3.582143744650302;3.0;4.0;912 | 1411 | 1315 | 1116 | 312
+postos_carregamento_ves.csv;Trimestre;text_or_date;63215;0;0.0;15;False;0;63215;;;;0;0;6.0;6.0;6.0;2026T1 | 2026T1 | 2026T1 | 2026T1 | 2026T1
+postos_carregamento_ves.csv;Distrito;text_or_date;63215;0;0.0;18;False;0;63215;;;;0;0;6.279981017163648;4.0;16.0;Aveiro | Faro | Porto | Coimbra | Faro
+postos_carregamento_ves.csv;Concelho;text_or_date;63215;0;0.0;278;False;0;63215;;;;0;0;8.91490943605157;4.0;27.0;Vale de Cambra | Tavira | Matosinhos | Coimbra | Lagoa
+postos_carregamento_ves.csv;Freguesia;text_or_date;63215;0;0.0;1377;False;0;63215;;;;0;0;20.18755042315906;3.0;114.0;Vila Chã, Codal e Vila Cova de Perrinho | Santa Catarina da Fonte do Bispo | São Mamede de Infesta e Senhora da Hora | Santa Clara e Castelo Viegas | Ferragudo
+postos_carregamento_ves.csv;Potência Máxima Admissível (kW);numeric;63215;0;0.0;433;False;63215;0;1.15;60000.0;365.18746167839913;0;0;4.598924305940046;3.0;7.0;400.0 | 160.0 | 100.0 | 630.0 | 20.7
+postos_carregamento_ves.csv;Pontos de ligação para instalações de PCVE;numeric;63215;0;0.0;59;False;63215;0;1.0;113.0;1.541722692398956;0;0;1.0085106382978724;1.0;3.0;1 | 1 | 1 | 1 | 1
+postos_carregamento_ves.csv;CodDistrito;numeric;63215;0;0.0;18;False;63215;0;1.0;18.0;10.0788895040734;0;0;1.6686862295341296;1.0;2.0;1 | 8 | 13 | 6 | 8
+postos_carregamento_ves.csv;CodDistritoConcelho;numeric;63215;0;0.0;278;False;63215;0;101.0;1824.0;1016.6343905718579;0;0;3.6686862295341296;3.0;4.0;119 | 814 | 1308 | 603 | 806
+postos_carregamento_ves.csv;CodDistritoConcelhoFreguesia;mixed;63215;0;0.0;1419;False;63165;50;10103.0;182415.0;101739.36184595899;0;0;6.0;6.0;6.0;011910 | 081404 | 130814 | 060336 | 080602
+potencia-contratada-contratos-ativos-municipio.csv;Data;text_or_date;133770;0;0.0;46;False;0;133770;;;;0;0;7.0;7.0;7.0;2025-10 | 2025-10 | 2025-10 | 2025-10 | 2025-10
+potencia-contratada-contratos-ativos-municipio.csv;Ano;numeric;133770;0;0.0;4;False;133770;0;2023.0;2026.0;2024.4488001794125;0;0;4.0;4.0;4.0;2025 | 2025 | 2025 | 2025 | 2025
+potencia-contratada-contratos-ativos-municipio.csv;Mês;numeric;133770;0;0.0;12;False;133770;0;1.0;12.0;6.294318606563505;0;0;1.216737684084623;1.0;2.0;10 | 10 | 10 | 10 | 10
+potencia-contratada-contratos-ativos-municipio.csv;Distrito;text_or_date;133770;0;0.0;18;False;0;133770;;;;0;0;7.251984749943934;4.0;16.0;Beja | Beja | Beja | Beja | Beja
+potencia-contratada-contratos-ativos-municipio.csv;Concelho;text_or_date;133770;0;0.0;278;False;0;133770;;;;0;0;10.171368767287134;4.0;27.0;Almodôvar | Almodôvar | Almodôvar | Almodôvar | Alvito
+potencia-contratada-contratos-ativos-municipio.csv;Freguesia;text_or_date;133770;0;0.0;2954;False;0;133770;;;;0;0;15.034940569634447;2.0;114.0;Santa Cruz | São Barnabé | Aldeia dos Fernandes | Santa Clara-a-Nova e Gomes Aires | Alvito
+potencia-contratada-contratos-ativos-municipio.csv;Potência Contratada;numeric;133770;0;0.0;>=50000;True;133770;0;0.14;447743.81;17815.60325342005;0;0;7.215220153995665;3.0;9.0;2760.45 | 2403.45 | 2206.24 | 4453.52 | 12092.99
+potencia-contratada-contratos-ativos-municipio.csv;Número de Contratos;numeric;133770;0;0.0;13911;False;133770;0;1.0;47894.0;2248.5043731778424;0;0;5.4369440083725795;3.0;7.0;578.0 | 426.0 | 387.0 | 798.0 | 899.0
+potencia-contratada-contratos-ativos-municipio.csv;Código Distrito;numeric;133770;0;0.0;18;False;133770;0;1.0;18.0;9.696673394632578;0;0;1.4969948418928012;1.0;2.0;2 | 2 | 2 | 2 | 2
+potencia-contratada-contratos-ativos-municipio.csv;Código Concelho;numeric;133770;0;0.0;278;False;133770;0;101.0;1824.0;977.8182701652089;0;0;3.496994841892801;3.0;4.0;202 | 202 | 202 | 202 | 203
+potencia-contratada-contratos-ativos-municipio.csv;Código Freguesia;mixed;133770;0;0.0;3184;False;133343;427;10103.0;182415.0;98015.78013843996;0;0;6.0;6.0;6.0;020205 | 020206 | 020208 | 020210 | 020301
+previsao-de-consumo.csv;Data/Hora;text_or_date;35036;0;0.0;35036;False;0;35036;;;;0;0;25.0;25.0;25.0;2026-01-01T00:00:00+00:00 | 2026-01-01T00:15:00+00:00 | 2026-01-01T00:30:00+00:00 | 2026-01-01T00:45:00+00:00 | 2026-01-01T01:00:00+00:00
+previsao-de-consumo.csv;Dia;numeric;35036;0;0.0;31;False;35036;0;1.0;31.0;15.71903185295125;0;0;1.7040758077406097;1.0;2.0;1 | 1 | 1 | 1 | 1
+previsao-de-consumo.csv;Mês;numeric;35036;0;0.0;12;False;35036;0;1.0;12.0;6.526429957757735;0;0;1.252083571183925;1.0;2.0;1 | 1 | 1 | 1 | 1
+previsao-de-consumo.csv;Ano;numeric;35036;0;0.0;1;False;35036;0;2026.0;2026.0;2026.0;0;0;4.0;4.0;4.0;2026 | 2026 | 2026 | 2026 | 2026
+previsao-de-consumo.csv;Data;text_or_date;35036;0;0.0;365;False;0;35036;;;;0;0;10.0;10.0;10.0;2026-01-01 | 2026-01-01 | 2026-01-01 | 2026-01-01 | 2026-01-01
+previsao-de-consumo.csv;Hora;text_or_date;35036;0;0.0;96;False;0;35036;;;;0;0;5.0;5.0;5.0;00:00 | 00:15 | 00:30 | 00:45 | 01:00
+previsao-de-consumo.csv;Muito Alta Tensão (kWh);numeric;35036;0;0.0;22144;False;35036;0;30391.0;122180.0;77360.8408779541;0;0;7.0102180614225365;7.0;8.0;36510.0 | 31270.0 | 31474.0 | 31431.0 | 31391.0
+previsao-de-consumo.csv;Alta Tensão (kWh);numeric;35036;0;0.0;24776;False;35036;0;99374.0;266670.0;204459.81750199795;0;0;7.999971457928988;7.0;8.0;138456.0 | 131843.0 | 132756.0 | 133343.0 | 133911.0
+previsao-de-consumo.csv;Média Tensão (kWh);numeric;35036;0;0.0;33318;False;35036;0;152638.0;830302.0;464477.9036134262;0;0;8.0;8.0;8.0;259489.0 | 255885.0 | 256653.0 | 256276.0 | 255473.0
+previsao-de-consumo.csv;Baixa Tensão (kWh);numeric;35036;0;0.0;33919;False;35036;0;301609.0;1618224.0;808830.3193572325;0;0;8.158836625185524;8.0;9.0;986191.0 | 1007764.0 | 994798.0 | 981675.0 | 967183.0
+previsao-de-consumo.csv;Total (kWh);numeric;35036;0;0.0;34325;False;35036;0;595554.0;2396450.0;1555128.8813506109;0;0;8.99957186893481;8.0;9.0;1420646.0 | 1426762.0 | 1415681.0 | 1402725.0 | 1387958.0

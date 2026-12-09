@@ -1,0 +1,155 @@
+﻿dataset;column;severity;alert;detail
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Código Postal;review;Valores negativos;"12 valores negativos; validar semântica da variável."
+02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv;Energia Ativa.1;review;Valores negativos;"1619 valores negativos; validar semântica da variável."
+20-caracterizacao-pes-contrato-ativo.csv;Freguesia;info;Valores em falta;9068 valores em falta (1.004%).
+20-caracterizacao-pes-contrato-ativo.csv;coddistritoconcelhofreguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+26-centrais.csv;Potência de Ligação;info;Valores em falta;1580 valores em falta (1.8929%).
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Freguesia;info;Valores em falta;2157 valores em falta (0.6836%).
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Energia Ativa;review;Valores negativos;"411 valores negativos; validar semântica da variável."
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Energia Ativa;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Código Concelho;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+3-consumos-faturados-por-municipio-ultimos-10-anos.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+8-total-upac-mensal.csv;Tipo de Tecnologia;info;Valores em falta;21 valores em falta (0.0038%).
+8-total-upac-mensal.csv;Nível de Tensão;info;Valores em falta;15 valores em falta (0.0027%).
+8-total-upac-mensal.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+apoios-baixa-tensao.csv;Geo Point;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+apoios-baixa-tensao.csv;Distrito;info;Valores em falta;1261556 valores em falta (42.1272%).
+apoios-baixa-tensao.csv;Concelho;info;Valores em falta;1261556 valores em falta (42.1272%).
+cadastro_iluminacao_publica.csv;Ano;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+cadastro_iluminacao_publica.csv;Mês;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+cadastro_iluminacao_publica.csv;Lâmpadas por Luminária;info;Valores em falta;40 valores em falta (0.4061%).
+cadastro_iluminacao_publica.csv;Lâmpadas;info;Valores em falta;40 valores em falta (0.4061%).
+cadastro_iluminacao_publica.csv;Potência Instalada Total (W);info;Valores em falta;884 valores em falta (8.9755%).
+cadastro_iluminacao_publica.csv;coddistritoconcelhofreguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;potencia_de_ligacao_ligado_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;potencia_de_ligacao_comprometido_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;potencia_de_ligacao_em_confirmacao_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_rari;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_rari;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_rari;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_rari;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (RARI);info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;grupo_at_mva_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_rari;info;Valores em falta;3 valores em falta (0.6383%).
+capacidade-rececao-rnd.csv;grupo_de_subestacoes_rari;info;Valores em falta;11 valores em falta (2.3404%).
+capacidade-rececao-rnd.csv;notas;info;Valores em falta;277 valores em falta (58.9362%).
+capacidade-rececao-rnd.csv;justificacao;info;Valores em falta;277 valores em falta (58.9362%).
+capacidade-rececao-rnd.csv;data_rari;info;Valores em falta;12 valores em falta (2.5532%).
+capacidade-rececao-rnd.csv;data_rari;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_ultimo_trimestre;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_ultimo_trimestre;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_ultimo_trimestre;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_ultimo_trimestre;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (Último Trimestre);info;Valores em falta;429 valores em falta (91.2766%).
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (Último Trimestre);review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_ultimo_trimestre;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+capacidade-rececao-rnd.csv;data_ultimo_trimestre;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+capacidade-rececao-rnd.csv;potencia_de_ligacao_ligado_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;Potência de Ligação-Comprometido [MVA] (Previsão);info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;potencia_de_ligacao_em_confirmacao_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_30kv_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_15kv_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_mt_10kv_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;capacidade_de_recepcao_at_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;Capacidade de recepção MT+AT [MVA] (Previsão);info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;grupo_at_mva_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;ligacao_rnt_barramento_60kv_previsao;info;Valores em falta;470 valores em falta (100.0%).
+capacidade-rececao-rnd.csv;data_previsao;info;Valores em falta;470 valores em falta (100.0%).
+caracteristicas-da-rede.csv;Ano;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+caracteristicas-da-rede.csv;Relação de transformação AT/MT [kV];review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+caracteristicas-da-rede.csv;Potência instalada [MVA];info;Valores em falta;34 valores em falta (7.7803%).
+caracteristicas-da-rede.csv;Ponta [MW];info;Valores em falta;34 valores em falta (7.7803%).
+caracteristicas-da-rede.csv;Regime de Neutro MT;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+carga-na-subestacao.csv;Ano;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+carga-na-subestacao.csv;Potência Garantida [MVA];review;Valores negativos;"2 valores negativos; validar semântica da variável."
+clientes-por-escalao-de-potencia.csv;Segmento de Potência Contratada (kVA);review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+clientes-por-escalao-de-potencia.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+comunidades-de-energia.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+consumo-total-nacional.csv;Data/Hora;info;Valores em falta;4 valores em falta (0.0029%).
+consumo-total-nacional.csv;Data/Hora;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumo-total-nacional.csv;Baixa Tensão (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumo-total-nacional.csv;Média Tensão (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumo-total-nacional.csv;Alta Tensão (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumo-total-nacional.csv;Muito Alta Tensão (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumo-total-nacional.csv;Total (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Simples (kWh);info;Valores em falta;145 valores em falta (0.1397%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Simples (kWh);review;Valores negativos;"4 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Simples (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Vazio (kWh);info;Valores em falta;6 valores em falta (0.0058%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Vazio (kWh);review;Valores negativos;"2 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Vazio (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Fora de Vazio (kWh);info;Valores em falta;615 valores em falta (0.5927%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Fora de Vazio (kWh);review;Valores negativos;"12 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Fora de Vazio (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Super Vazio (kWh);info;Valores em falta;13787 valores em falta (13.2874%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Super Vazio (kWh);review;Valores negativos;"1 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Super Vazio (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Ponta (kWh);info;Valores em falta;793 valores em falta (0.7643%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Ponta (kWh);review;Valores negativos;"2 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Ponta (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Cheias (kWh);info;Valores em falta;341 valores em falta (0.3286%).
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Cheias (kWh);review;Valores negativos;"2 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Cheias (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Total (kWh);review;Valores negativos;"5 valores negativos; validar semântica da variável."
+consumos-faturados-por-periodo-tarifario.csv;Energia Ativa Total (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumos-faturados-por-periodo-tarifario.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+consumos_horario_codigo_postal.csv;Código Postal;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+consumos_horario_codigo_postal.csv;Energia ativa (kWh);review;Valores negativos;"15 valores negativos; validar semântica da variável."
+consumos_horario_codigo_postal.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal1000a2000.csv;Energia ativa (kWh);review;Valores negativos;"1 valores negativos; validar semântica da variável."
+consumoshorariocodigopostal1000a2000.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal2001a2500.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal2501a2695.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal2696a2820.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal2821a3080.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal3081a3780.csv;Energia ativa (kWh);review;Valores negativos;"7 valores negativos; validar semântica da variável."
+consumoshorariocodigopostal3081a3780.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal3781a4420.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal4421a4550.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal4551a4770.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal4771a5200.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal5201a7400.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostal7401a8970.csv;Energia ativa (kWh);review;Valores negativos;"1 valores negativos; validar semântica da variável."
+consumoshorariocodigopostal7401a8970.csv;Energia ativa (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+consumoshorariocodigopostaloutros.csv;Código Postal;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
+consumoshorariocodigopostaloutros.csv;Energia ativa (kWh);review;Valores negativos;"2 valores negativos; validar semântica da variável."
+dataset36_energia_injectada_rede.csv;Energia Injetada (kWh);info;Valores em falta;5 valores em falta (0.0071%).
+dataset36_energia_injectada_rede.csv;Energia Injetada (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+dataset36_energia_injectada_rede.csv;Auxiliar;info;Valores em falta;5 valores em falta (0.0071%).
+dataset36_energia_injectada_rede.csv;Auxiliar;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Data/Hora;info;Valores em falta;4 valores em falta (0.0029%).
+energia-injetada-na-rede-de-distribuicao.csv;Data/Hora;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Cogeração (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Eólica (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Fotovoltaica (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Hídrica (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Outras Tecnologias (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-injetada-na-rede-de-distribuicao.csv;Rede Distribuição (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-produzida-total-nacional.csv;Data/Hora;info;Valores em falta;4 valores em falta (0.0029%).
+energia-produzida-total-nacional.csv;Data/Hora;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-produzida-total-nacional.csv;Mercado (kWh);review;Valores negativos;"457 valores negativos; validar semântica da variável."
+energia-produzida-total-nacional.csv;Mercado (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-produzida-total-nacional.csv;Regime Especial (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia-produzida-total-nacional.csv;Total (kWh);info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+energia_injectada_upac.csv;Distrito;info;Valores em falta;39 valores em falta (0.1911%).
+energia_injectada_upac.csv;Concelho;info;Valores em falta;368 valores em falta (1.8034%).
+energia_injectada_upac.csv;Código Distrito;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+energia_injectada_upac.csv;Código Concelho;info;Valores em falta;39 valores em falta (0.1911%).
+energia_injectada_upac.csv;Código Concelho;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+energia_injectada_upac.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+postos-transformacao-distribuicao.csv;Código de Instalação;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+postos-transformacao-distribuicao.csv;Coordenadas Geográficas;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+postos-transformacao-distribuicao.csv;Potência Contratada [kVA];review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+postos-transformacao-distribuicao.csv;Número de Clientes;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+postos-transformacao-distribuicao.csv;Potência Geração [kW];review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+postos-transformacao-distribuicao.csv;Número de Clientes Produtores;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+postos-transformacao-distribuicao.csv;Histograma de Utilização;info;Valores em falta;2456 valores em falta (3.3907%).
+postos-transformacao-distribuicao.csv;Histograma de Utilização;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+postos_carregamento_ves.csv;CodDistritoConcelhoFreguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+potencia-contratada-contratos-ativos-municipio.csv;Potência Contratada;info;Cardinalidade limitada;"Foram encontrados pelo menos 50 000 valores distintos; contagem truncada para limitar memória."
+potencia-contratada-contratos-ativos-municipio.csv;Código Freguesia;review;Possível mistura de tipos;Alguns valores são convertíveis em número e outros não.
+previsao-de-consumo.csv;Ano;review;Variável constante;A coluna tem apenas um valor distinto nos registos não nulos.
