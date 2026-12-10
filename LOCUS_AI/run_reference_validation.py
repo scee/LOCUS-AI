@@ -83,7 +83,7 @@ def main():
     parser.add_argument("--input-dir", default="data/raw/eredes")
     parser.add_argument("--output-dir", default="reports/normalization")
     parser.add_argument("--reference-dir", default="data/reference/caop/referencias")
-    parser.add_argument("--postal-reference", default="data/reference/codigos_postais/codigos_postais.csv")
+    parser.add_argument("--postal-reference", default="data/reference/codigos_postais/codigos_postais_referencia.csv")
     parser.add_argument("--chunksize", type=int, default=100_000)
     args = parser.parse_args()
     result = run(args.input_dir, args.output_dir, args.reference_dir, args.postal_reference, args.chunksize)
