@@ -190,6 +190,8 @@ LOCUS_AI/
 			|delete.txt
 		|integration/
 			|delete.txt
+		|machine_learning/
+			|metricas_previsao_consumo_experimental.json
 		|normalization/
 			|postal_codes_external_review.csv
 			|validacao_codigo_designacao.csv
@@ -201,7 +203,6 @@ LOCUS_AI/
 			|profiling_datasets.csv
 		|temporal_analysis/
 			|delete.txt
-		|metricas_previsao_consumo_experimental.json
 	|tests/
 		|test_acquisition.py
 		|test_characterization.py
