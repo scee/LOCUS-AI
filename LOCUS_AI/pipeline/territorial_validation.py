@@ -2,7 +2,7 @@
 from __future__ import annotations
 from pathlib import Path
 import pandas as pd
-from .normalization import compare_territorial_code_name
+from pipeline.normalization import compare_territorial_code_name
 
 def load_caop_references(reference_dir: str | Path) -> dict:
     """

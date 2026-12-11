@@ -15,8 +15,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from .normalization import validate_postal_value, load_postal_reference
-from .territorial_validation import load_caop_references, validate_territorial_row
+from pipeline.normalization import validate_postal_value, load_postal_reference
+from pipeline.territorial_validation import load_caop_references, validate_territorial_row
 
 try:
     from tqdm import tqdm

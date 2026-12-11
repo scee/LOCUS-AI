@@ -201,14 +201,19 @@ LOCUS_AI/
 			|profiling_datasets.csv
 		|temporal_analysis/
 			|delete.txt
+		|metricas_previsao_consumo_experimental.json
 	|tests/
 		|test_acquisition.py
 		|test_characterization.py
 		|test_integration.py
+		|test_machine_learning.py
 		|test_normalization.py
+		|test_territorial_statuses.py
 		|test_territorial_validation.py
 	|.gitignore
 	|app.py
+	|integration&ML-README.md
 	|Normalização territorial (starter)-README.md
+	|requirements.txt
 	|run_profiling-README.md
 	|validação territorial e postal-README.md
