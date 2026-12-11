@@ -6,6 +6,8 @@ LOCUS_AI/
 			|delete.txt
 		|raw/
 			|eredes/
+				|previsao/
+					|previsao-de-consumo.csv
 				|02-consumos-faturados-por-codigo-postal-ultimos-5-anos.csv
 				|3-consumos-faturados-por-municipio-ultimos-10-anos.csv
 				|8-total-upac-mensal.csv
@@ -43,7 +45,6 @@ LOCUS_AI/
 				|postos_carregamento_ves.csv
 				|postos-transformacao-distribuicao.csv
 				|potencia-contratada-contratos-ativos-municipio.csv
-				|previsao-de-consumo.csv
 			|delete.txt
 		|reference/
 			|caop/

@@ -1,4 +1,4 @@
-"""Validação territorial e postal em lote, otimizada por valores distintos.
+"""Validação territorial e postal em lote, otimizada por valores distintos.\n\nInclui estados separados para nomes em falta e códigos agregados/placeholders.
 
 Executar a partir da raiz do projeto:
     python -m pipeline.run_reference_validation

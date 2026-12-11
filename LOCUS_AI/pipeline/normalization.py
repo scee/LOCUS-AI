@@ -266,6 +266,38 @@ def compare_territorial_code_name(
     """
     normalized_code = normalize_admin_code(code)
     normalized_name = normalize_territorial_name(name)
+
+    # Categorias agregadas/placeholders não representam freguesias individuais.
+    raw_name = _clean_identifier(name)
+    placeholder_code = bool(
+        normalized_code and re.fullmatch(r"\\d{2}[- ]{4}", normalized_code)
+    )
+    aggregate_name = bool(
+        normalized_name and (
+            normalized_name == "outros" or normalized_name.startswith("outros ")
+        )
+    )
+    if placeholder_code or aggregate_name:
+        return {
+            "code": normalized_code,
+            "name": raw_name,
+            "normalized_name": normalized_name,
+            "status": "AGGREGATE_OR_PLACEHOLDER_CODE",
+            "matched_versions": [],
+            "reference_name_candidates": [],
+        }
+
+    # Ausência de designação é uma condição própria, não uma divergência.
+    if normalized_name is None:
+        return {
+            "code": normalized_code,
+            "name": raw_name,
+            "normalized_name": None,
+            "status": "MISSING_TERRITORIAL_NAME",
+            "matched_versions": [],
+            "reference_name_candidates": [],
+        }
+
     matched_versions, candidates = [], []
     for version, by_code in references.items():
         ref = by_code.get(normalized_code) if normalized_code else None
