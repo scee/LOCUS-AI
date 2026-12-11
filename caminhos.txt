@@ -1,9 +1,5 @@
 LOCUS_AI/
 	|data/
-		|interim/
-			|delete.txt
-		|processed/
-			|delete.txt
 		|raw/
 			|eredes/
 				|previsao/
@@ -45,7 +41,6 @@ LOCUS_AI/
 				|postos_carregamento_ves.csv
 				|postos-transformacao-distribuicao.csv
 				|potencia-contratada-contratos-ativos-municipio.csv
-			|delete.txt
 		|reference/
 			|caop/
 				|correspondencias/
@@ -166,19 +161,12 @@ LOCUS_AI/
 				|LOCUS_AI_Lote3_Validacao_Codigos_Postais.csv
 				|LOCUS_AI_Validacao_Historica_413_Codigos.csv
 	|docs/
-		|methodology/
-			|delete.txt
 		|Inventario_Tecnico_E-REDES_LOCUS_AI.csv
 		|LOCUS_AI_Diagnostico_Normalizacao_Territorial.csv
 		|LOCUS_AI_Matriz_Caracterizacao_38_Datasets.csv
-	|pages/
-		|delete.txt
 	|pipeline/
 		|acquisition.py
 		|characterization.py
-		|cleaning.py
-		|clustering.py
-		|exploratory_analysis.py
 		|integration.py
 		|machine_learning.py
 		|normalization.py
@@ -186,10 +174,6 @@ LOCUS_AI/
 		|run_reference_validation.py
 		|territorial_validation.py
 	|reports/
-		|data_quality/
-			|delete.txt
-		|integration/
-			|delete.txt
 		|machine_learning/
 			|metricas_previsao_consumo_experimental.json
 		|normalization/
@@ -201,20 +185,14 @@ LOCUS_AI/
 			|profiling_colunas.csv
 			|profiling_completo.json
 			|profiling_datasets.csv
-		|temporal_analysis/
-			|delete.txt
 	|tests/
-		|test_acquisition.py
-		|test_characterization.py
 		|test_integration.py
 		|test_machine_learning.py
 		|test_normalization.py
 		|test_territorial_statuses.py
 		|test_territorial_validation.py
 	|.gitignore
-	|app.py
 	|integration&ML-README.md
 	|Normalização territorial (starter)-README.md
-	|requirements.txt
 	|run_profiling-README.md
 	|validação territorial e postal-README.md
