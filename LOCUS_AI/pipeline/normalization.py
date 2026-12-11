@@ -270,7 +270,7 @@ def compare_territorial_code_name(
     # Categorias agregadas/placeholders não representam freguesias individuais.
     raw_name = _clean_identifier(name)
     placeholder_code = bool(
-        normalized_code and re.fullmatch(r"\\d{2}[- ]{4}", normalized_code)
+        normalized_code and re.fullmatch(r"\d{2}[- ]{4}", normalized_code)
     )
     aggregate_name = bool(
         normalized_name and (
