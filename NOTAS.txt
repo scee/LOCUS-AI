@@ -1,1 +1,7 @@
 python -m pytest tests -v --tb=short | Tee-Object -FilePath "reports/tests/full_suite_20261212.txt"
+
+1. Confirmar unicidade da chave.
+2. Confirmar cobertura temporal.
+3. Confirmar cobertura territorial.
+4. Analisar os valores em falta.
+5. Só então repetir o Machine Learning
