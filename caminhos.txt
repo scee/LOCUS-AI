@@ -170,6 +170,7 @@ LOCUS_AI/
 	|pipeline/
 		|acquisition.py
 		|characterization.py
+		|diagnose_negative_predictions.py
 		|evaluate_forecast_diagnostics.py
 		|evaluate_forecast_errors.py
 		|integration.py
