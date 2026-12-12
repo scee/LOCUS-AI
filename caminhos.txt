@@ -186,6 +186,8 @@ LOCUS_AI/
 				|metricas_previsao_consumo.json
 				|modelo_regressao_consumo.joblib
 				|previsoes_consumo_teste.csv
+				|avaliacao_erros_por_territorio.csv
+				|avaliacao_erros_por_nivel_tensao.csv
 			|metricas_previsao_consumo_experimental.json
 		|normalization/
 			|postal_codes_external_review.csv
