@@ -1,0 +1,1 @@
+python -m pytest tests -v --tb=short | Tee-Object -FilePath "reports/tests/full_suite_20261212.txt"
