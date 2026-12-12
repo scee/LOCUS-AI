@@ -170,6 +170,8 @@ LOCUS_AI/
 	|pipeline/
 		|acquisition.py
 		|characterization.py
+		|evaluate_forecast_diagnostics.py
+		|evaluate_forecast_errors.py
 		|integration.py
 		|machine_learning.py
 		|normalization.py
@@ -183,11 +185,16 @@ LOCUS_AI/
 				|modelo_regressao_consumo.joblib
 				|previsoes_consumo_teste.csv
 			|experiencia_02_corrigida/
+				|diagnostico_erros/
+					|anomalias_previsoes.csv
+					|evolucao_mensal_territorios_selecionados.csv
+					|resumo_anomalias.csv
+					|territorios_selecionados_top20.csv
+				|avaliacao_erros_por_nivel_tensao.csv
+				|avaliacao_erros_por_territorio.csv
 				|metricas_previsao_consumo.json
 				|modelo_regressao_consumo.joblib
 				|previsoes_consumo_teste.csv
-				|avaliacao_erros_por_territorio.csv
-				|avaliacao_erros_por_nivel_tensao.csv
 			|metricas_previsao_consumo_experimental.json
 		|normalization/
 			|postal_codes_external_review.csv
