@@ -42,7 +42,7 @@ DEFAULT_AUXILIARY_FEATURES = [
 
 def _prepare_input(data: pd.DataFrame | str | Path) -> pd.DataFrame:
     if isinstance(data, (str, Path)):
-        df = pd.read_csv(data, sep=";", encoding="utf-8-sig")
+        df = pd.read_csv(data, sep=";", encoding="utf-8-sig", dtype={"territory_code": "string"})
     else:
         df = data.copy()
 
