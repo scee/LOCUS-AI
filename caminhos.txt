@@ -178,6 +178,10 @@ LOCUS_AI/
 		|territorial_validation.py
 	|reports/
 		|machine_learning/
+			|experiencia_02/
+				|metricas_previsao_consumo.json
+				|modelo_regressao_consumo.joblib
+				|previsoes_consumo_teste.csv
 			|metricas_previsao_consumo_experimental.json
 		|normalization/
 			|postal_codes_external_review.csv
