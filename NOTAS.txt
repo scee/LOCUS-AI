@@ -5,3 +5,23 @@ python -m pytest tests -v --tb=short | Tee-Object -FilePath "reports/tests/full_
 3. Confirmar cobertura territorial.
 4. Analisar os valores em falta.
 5. Só então repetir o Machine Learning
+
+- Excluir ou separar os registos agregados da modelação por freguesia.
+- Não imputar automaticamente variáveis auxiliares em falta.
+- Confirmar a cobertura mensal por série.
+- Manter a separação cronológica entre treino e teste.
+- Comparar os resultados por nível de tensão.
+
+-Cobertura temporal-
+Proposta: na primeira experiência, utilizar apenas séries com os 70 meses completos. Depois, estudar separadamente as séries incompletas.
+
+-Correspondência territorial-
+O diagnóstico encontrou zero códigos associados a várias designações.
+Isto é positivo: não identificámos inconsistências internas do tipo: Código: 010103, Designação A: AGUADA DE CIMA, Designação B: Outra designação
+Contudo, há 2 157 registos sem designação, concentrados em códigos específicos. Alguns apresentam 12 meses sem nome, o que sugere que a ausência é persistente e não apenas um problema isolado.
+Não devemos inventar ou preencher designações com base em aproximações. A resolução deve utilizar as referências CAOP/INE já existentes.
+
+-Registos agregados-
+Identificaste 18 códigos com o formato NN----, associados a designações OUTROS [DISTRITO].
+Estes registos não representam freguesias individuais. Devem ser excluídos da primeira experiência de previsão por freguesia, mas preservados no dataset integrado.
+Não os devemos eliminar da fonte: podem ser úteis numa futura análise agregada por distrito.
