@@ -1,5 +1,8 @@
 LOCUS_AI/
 	|data/
+		|processed/
+			|consumo_integrado.csv
+			|consumo_integrado_modelacao.csv
 		|raw/
 			|eredes/
 				|previsao/
@@ -185,6 +188,10 @@ LOCUS_AI/
 			|profiling_colunas.csv
 			|profiling_completo.json
 			|profiling_datasets.csv
+		|tests/
+			|full_suite_20261212.txt
+			|integration_20261212.txt
+			|machine_learning_20261212.txt
 	|tests/
 		|test_integration.py
 		|test_machine_learning.py
