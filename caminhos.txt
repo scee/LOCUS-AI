@@ -182,6 +182,10 @@ LOCUS_AI/
 				|metricas_previsao_consumo.json
 				|modelo_regressao_consumo.joblib
 				|previsoes_consumo_teste.csv
+			|experiencia_02_corrigida/
+				|metricas_previsao_consumo.json
+				|modelo_regressao_consumo.joblib
+				|previsoes_consumo_teste.csv
 			|metricas_previsao_consumo_experimental.json
 		|normalization/
 			|postal_codes_external_review.csv
