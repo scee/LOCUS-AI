@@ -218,8 +218,3 @@ LOCUS_AI/
 		|test_normalization.py
 		|test_territorial_statuses.py
 		|test_territorial_validation.py
-	|.gitignore
-	|integration&ML-README.md
-	|Normalização territorial (starter)-README.md
-	|run_profiling-README.md
-	|validação territorial e postal-README.md
