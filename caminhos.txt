@@ -189,7 +189,9 @@ LOCUS_AI/
 				|diagnostico_erros/
 					|anomalias_previsoes.csv
 					|evolucao_mensal_territorios_selecionados.csv
+					|previsoes_negativas_detalhe.csv
 					|resumo_anomalias.csv
+					|resumo_previsoes_negativas.json
 					|territorios_selecionados_top20.csv
 				|avaliacao_erros_por_nivel_tensao.csv
 				|avaliacao_erros_por_territorio.csv

@@ -1,8 +1,8 @@
 
 # Dados originais e processados
 data/raw/
-data/interim/
-data/processed/
+LOCUS_AI/docs/CAOP_Continente_2025-gpkg/Continente_CAOP2025.gpkg
+LOCUS_AI/data/reference/caop/historica/2025/continente/Continente_CAOP2025.gpkg
 
 # Python
 __pycache__/
@@ -20,3 +20,4 @@ venv/
 # Ficheiros temporários
 *.tmp
 .DS_Store
+
