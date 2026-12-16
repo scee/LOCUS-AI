@@ -1,0 +1,116 @@
+@startuml
+title LOCUS AI — Diagrama de Casos de Uso
+
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam actorStyle stickman
+skinparam usecase {
+  BackgroundColor White
+  BorderColor #333333
+  ArrowColor #555555
+}
+skinparam rectangle {
+  BorderColor #333333
+}
+
+actor "Administrador" as Admin
+actor "Utilizador /\nDecisor territorial" as User
+actor "E-REDES_Data" as EREDES
+actor "Pordata" as Pordata
+
+rectangle "Sistema LOCUS AI" {
+
+  package "Aquisição e preparação de dados" {
+    usecase "Gerir fontes de dados\ne metadados" as UC01
+    usecase "Adquirir dados" as UC02
+    usecase "Integrar e preparar dados" as UC03
+    usecase "Validar qualidade e\nadequação dos dados" as UC04
+    usecase "Disponibilizar dados\npreparados" as UC05
+  }
+
+  package "Exploração e análise territorial" {
+    usecase "Explorar informação\nterritorial" as UC06
+    usecase "Selecionar unidade\nterritorial" as UC07
+    usecase "Selecionar indicadores" as UC08
+    usecase "Definir período\ntemporal" as UC09
+    usecase "Visualizar indicadores\nem mapa" as UC10
+    usecase "Consultar evolução\ntemporal" as UC11
+    usecase "Comparar territórios\ne/ou períodos" as UC12
+    usecase "Realizar análise\nestatística" as UC13
+    usecase "Analisar correlações" as UC14
+    usecase "Identificar tendências" as UC15
+    usecase "Consultar resultados\nintegrados" as UC16
+  }
+
+  package "Capacidades condicionais — dependentes da viabilidade dos dados" {
+    usecase "Agrupar territórios\nsemelhantes (clustering)" as UC17
+    usecase "Consultar grupos\nterritoriais" as UC18
+    usecase "Gerar previsões de\nconsumo elétrico" as UC19
+    usecase "Consultar previsões\ne métricas" as UC20
+    usecase "Consultar informação e\nlimitações do modelo" as UC21
+  }
+}
+
+' Responsabilidades do administrador
+Admin -- UC01
+Admin -- UC05
+Admin -- UC02
+Admin -- UC03
+Admin -- UC04
+
+' Fontes externas de dados
+EREDES -- UC02
+Pordata -- UC02
+
+' Objetivos do utilizador
+User -- UC06
+User -- UC10
+User -- UC11
+User -- UC12
+User -- UC13
+User -- UC14
+User -- UC15
+User -- UC16
+
+' Exploração: comportamento comum obrigatório
+UC06 ..> UC07 : <<include>>
+UC06 ..> UC08 : <<include>>
+UC06 ..> UC09 : <<include>>
+UC06 ..> UC16 : <<include>>
+
+' Análises especializadas disponíveis no âmbito da exploração
+User -- UC17
+User -- UC18
+User -- UC19
+User -- UC20
+User -- UC21
+
+UC18 ..> UC17 : <<extend>>
+UC20 ..> UC19 : <<extend>>
+UC21 ..> UC19 : <<extend>>
+
+note right of UC17
+  Prioridade média.
+  Executar apenas quando existirem
+  dados adequados e resultados
+  interpretáveis.
+end note
+
+note right of UC19
+  Prioridade média.
+  Depende de dados suficientes,
+  modelo validado e métricas
+  adequadas.
+end note
+
+note bottom of UC08
+  Os indicadores são selecionados
+  entre as dimensões disponíveis:
+  energética, demográfica,
+  económica e territorial/geográfica.
+  Ambiental: extensão condicional,
+  se existirem fontes adequadas.
+end note
+
+@enduml

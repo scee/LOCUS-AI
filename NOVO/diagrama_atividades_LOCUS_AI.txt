@@ -3,74 +3,155 @@ title LOCUS AI — Diagrama de Atividades
 
 |Administrador (E-Redes)|
 start
-:Consultar fontes de dados disponíveis;
-:Registar fontes e respetivos metadados;
-:Adquirir dados E-REDES_Data e Pordata;
 
-if (Aquisição concluída com sucesso?) then (Sim)
-  :Registar origem e resultado da aquisição;
-else (Não)
-  :Registar erro da aquisição;
-  :Notificar administrador;
-  stop
-endif
+    :Consultar fontes de dados disponíveis;
+    :Registar fontes e respetivos metadados;
+    :Adquirir dados E-REDES_Data e Pordata;
 
-:Tratar valores em falta e duplicados;
-:Corrigir inconsistências e uniformizar unidades;
-:Normalizar variáveis numéricas;
-
-|Sistema LOCUS AI|
-while (Dados adequados para análise?) is (Não)
-  |Administrador (E-Redes)|
-  :Identificar problemas nos dados;
-  :Corrigir dados ou ajustar a fonte;
-  :Reprocessar os dados;
-  |Sistema LOCUS AI|
-endwhile (Sim)
-
-:Disponibilizar dados preparados;
-
-|Utilizador (E-Redes)|
-partition "Fase 2: Delimitação da Consulta (US04-US05)" {
-  :Selecionar uma ou mais dimensão(ões) de análise:\n• Energética (Foco Principal)\n• Demográfica & Económica (Suporte)\n• Territorial / Geográfica (Estruturante)\n• Ambiental (Extensão Futura / Condicional);
-
-  :Definir unidade(s) territorial(is):\n• **Núcleo Piloto:** Município da Guarda (e freguesias, se disponíveis)\n• **Arredores (Limítrofes):** Pinhel, Almeida, Celorico da Beira,\n  Gouveia, Manteigas, Belmonte, Covilhã e Sabugal\n• **Escala Regional:** Distrito da Guarda (14 mun.) / NUTS III Beiras e Serra da Estrela (15 mun.);
-
-  :Indicadores elegíveis:\n• **Energéticos:** Consumo total (kWh/MWh), por tensão (BTN/BTE/MT) e per capita\n• **Demográficos:** População residente, densidade (hab./km²) e agregados\n• **Económicos:** Poder de compra per capita, empresas e emprego\n• **Territoriais:** Área (km²), alojamentos e limites administrativos\n• **Ambientais (Opcional):** Emissões de CO₂ e resíduos per capita;
-
-  :Definir intervalo temporal e submeter pedido;
-}
-
-|Sistema LOCUS AI|
-:Verificar disponibilidade e compatibilidade dos dados;
-
-if (Existem dados suficientes?) then (Sim)
-  fork
-    :Executar análise descritiva, correlações e tendências;
-  fork again
-    :Comparar territórios e/ou períodos;
-  fork again
-    if (Clustering viável e solicitado?) then (Sim)
-      :Agrupar territórios semelhantes;
+    if (Aquisição concluída com sucesso?) then (Sim)
+        :Registar origem e resultado da aquisição;
+        :Integrar e preparar os conjuntos de dados;
+    else (Não)
+        |Sistema LOCUS AI|
+        :Registar erro da aquisição;
+        :Preparar menssagem de erro;
+        |Administrador (E-Redes)|
+        :Consultar menssagem;
+        stop
     endif
-  fork again
-    if (Previsão viável e solicitada?) then (Sim)
-      :Executar modelo preditivo validado;
+
+    |Sistema LOCUS AI|
+    :Tratar valores em falta e duplicados;
+    :Corrigir inconsistências;
+    :Uniformizar formatos e unidades;
+    :Normalizar variáveis numéricas;
+
+    while (Dados adequados para análise?) is (Não)
+        |Administrador (E-Redes)|
+        :Identificar problemas no processo e integração;
+        :Corrigir problemas;
+        :Solicitar reprocessamento;
+        |Sistema LOCUS AI|
+        :Reprocessar os dados;
+    endwhile (Sim)
+
+    :Disponibilizar dados preparados;
+
+    |Utilizador (E-Redes)|
+    :Iniciar processo;
+    
+    :Selecionar uma ou mais dimensão(ões) de análise:\n• **Energética** (Foco Principal)\n• **Demográfica** (Suporte)\n• **Económica** (Suporte)\n• **Territorial / Geográfica** (Estruturante)\n• **Ambiental** (Extensão Futura / Condicional);
+
+    |Sistema LOCUS AI|
+    if (Alguma opção selecionada?) then (Sim)
+        :Recolher dados da(s) dimensão(ões) de análise selecionada(s);
+    else (Não)
+        |Utilizador (E-Redes)|
+        :Notificar Utilizador:\n"Obrigatório ter pelo menos uma dimensão de análise selecionada";
+        while (Alguma opção?) is (Não)
+            :Selecionar uma ou mais dimensã(ões) de análise disponível(is);
+        endwhile (Sim)
     endif
-  end fork
+    
+    :Definir uma ou mais unidade(s) territorial(is):\n• **Município Piloto**: Município da Guarda (e freguesias, se disponíveis)\n• **Arredores (Limítrofes)**: Pinhel, Almeida, Celorico da Beira, Gouveia, Manteigas, Belmonte, Covilhã e Sabugal\n• **Escala Regional**: Distrito da Guarda (14 mun.) / NUTS III Beiras e Serra da Estrela (15 mun.);
+    
+    |Sistema LOCUS AI|
+    if (Alguma opção definida?) then (Sim)
+        :Recolher dados da(s) unidade(s) territorial(is) definida(s);
+    else (Não)
+        |Utilizador (E-Redes)|
+        :Notificar Utilizador:\n"Obrigatório ter pelo menos uma unidade territorial definida";
+        while (Alguma opção?) is (Não)
+            :Definir uma ou mais unidade(s) territorial(is) disponível(is);
+        endwhile (Sim)
+    endif
+    
+    :Definir um ou mais indicador(es) elegível(is):\n• **Energéticos**: Consumo total (kWh/MWh), por tensão (BTN/BTE/MT) e per capita\n• **Demográficos**: População residente, densidade (hab./km²) e agregados\n• **Económicos**: Poder de compra per capita, empresas e emprego\n• **Territoriais**: Área (km²), alojamentos e limites administrativos\n• **Ambientais (Opcional)**: Emissões de CO₂ e resíduos per capita;
 
-  :Consolidar resultados e preparar mapas/gráficos;
+    |Sistema LOCUS AI|
+    if (Alguma opção selecionada?) then (Sim)
+        :Recolher dados do(s) indicador(es) elegível(is) definido(s);
+    else (Não)
+        |Utilizador (E-Redes)|
+        :Notificar Utilizador:\n"Obrigatório ter pelo menos um indicador elegível definido";
+        while (Alguma opção?) is (Não)
+            :Definir um ou mais indicador(es) elegível(is) disponível(is);
+        endwhile (Sim)
+    endif
+    
+    |Sistema LOCUS AI|
+    if (Intervalo temporal possível?) then (Sim)
+        |Utilizador (E-Redes)|
+        :Definir intervalo temporal;
+        while (Intervalo válido?) is (Não)
+            :Definir intervalo temporal;
+        endwhile (Sim)
+    else (Não)
+        :Opção indisponível;
+        |Sistema LOCUS AI|
+        :Definir intervalo temporal possível;
+        |Utilizador (E-Redes)|
+    endif
+    
+    :Solicitar análise;
 
-  |Utilizador (E-Redes)|
-  :Consultar resultados e respetivo contexto;
+    if (Análise com clustering?) then (Sim)
+        |Sistema LOCUS AI|
+        :Preparar dados para clustering;
+        |Utilizador (E-Redes)|
+    else (Não)
+    endif
 
-else (Não)
-  :Identificar dados em falta ou incompatíveis;
-  :Preparar mensagem explícita de limitações;
+    if (Análise com previsão?) then (Sim)
+        |Sistema LOCUS AI|
+        :Preparar dados para previsão;
+        |Utilizador (E-Redes)|
+    else (Não)
+    endif
+    
+    :Submeter pedido;
 
-  |Utilizador (E-Redes)|
-  :Consultar mensagem de indisponibilidade;
-endif
+    |Sistema LOCUS AI|
+    :Verificar disponibilidade e compatibilidade dos dados;
+
+    if (Existem dados suficientes?) then (Sim)
+        fork
+            :Executar análise descritiva, correlações e tendências;
+        fork again
+            :Comparar territórios e/ou períodos;
+        fork again
+            if (Clustering viável e solicitado?) then (Sim)
+                :Que variáveis serão utilizadas?;
+                :Que territórios ou observações serão agrupados?;
+                :Existem dados suficientes para produzir agrupamentos relevantes?;
+                :Agrupar territórios semelhantes;
+            else (Não)
+            endif
+        fork again
+            if (Previsão viável e solicitada?) then (Sim)
+                :Qual é a variável a prever?;
+                :Qual é o território selecionado?;
+                :Qual é o horizonte temporal da previsão?;
+                :Existe um modelo previamente treinado e validado para esse caso?;
+                :Executar modelo preditivo validado;
+            else (Não)
+            endif
+        end fork
+
+        :Consolidar resultados;
+        :Preparar mapas/gráficos;
+
+        |Utilizador (E-Redes)|
+        :Consultar resultados e respetivo contexto;
+
+    else (Não)
+        |Sistema LOCUS AI|
+        :Identificar dados em falta ou incompatíveis;
+        :Preparar mensagem explícita de limitações;
+
+        |Utilizador (E-Redes)|
+        :Consultar mensagem de indisponibilidade;
+    endif
 
 stop
 @enduml
