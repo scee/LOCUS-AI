@@ -16,7 +16,7 @@ CSS_PATH = PROJECT_ROOT / "styles" / "main.css"
 
 st.set_page_config(
     page_title="LOCUS AI | Territorial Intelligence",
-    page_icon=str(ICON_PATH) if ICON_PATH.exists() else "🌐",
+    page_icon=str(ICON_PATH) if ICON_PATH.exists() else "LAI*",
     layout="wide",
     initial_sidebar_state="expanded",
 )
