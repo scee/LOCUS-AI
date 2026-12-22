@@ -1,0 +1,696 @@
+
+/* ============================================================
+   LOCUS AI — DESIGN SYSTEM
+   FOUNDATION / THEME-AWARE
+   ============================================================ */
+
+
+/* ============================================================
+   01. STATIC DESIGN TOKENS
+   ============================================================ */
+
+$font-primary: "Inter", sans-serif;
+$font-mono: "DM Mono", "SFMono-Regular", monospace;
+
+$radius-sm: 5px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+
+$transition: 0.22s ease;
+
+
+/* ============================================================
+   02. DEFAULT THEME FALLBACK
+   ============================================================ */
+
+:root {
+    --locus-primary: #00B8D9;
+    --locus-primary-hover: #0095B3;
+    --locus-primary-soft: rgba(0, 184, 217, 0.12);
+    --locus-primary-border: rgba(0, 184, 217, 0.30);
+
+    --locus-bg: #0B1117;
+    --locus-surface: #111B24;
+    --locus-surface-alt: #182630;
+    --locus-surface-hover: #1D303C;
+
+    --locus-text: #E8EEF2;
+    --locus-muted: #91A0AC;
+    --locus-subtle: #647481;
+
+    --locus-border: #263640;
+    --locus-border-strong: #354956;
+
+    --locus-input-bg: #111B24;
+
+    --locus-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+
+    --locus-success: #27B980;
+    --locus-warning: #E5A000;
+    --locus-danger: #E05A67;
+
+    --locus-chart-grid: #263640;
+    --locus-chart-text: #91A0AC;
+    --locus-chart-tooltip-bg: #111B24;
+}
+
+
+/* ============================================================
+   03. GLOBAL FOUNDATION
+   ============================================================ */
+
+html,
+body,
+[data-testid="stApp"],
+[data-testid="stAppViewContainer"] {
+    font-family: $font-primary;
+    color: var(--locus-text);
+}
+
+html {
+    color-scheme: var(--locus-color-scheme, dark);
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--locus-bg);
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stMain"] {
+    background: var(--locus-bg);
+}
+
+.block-container {
+    width: 100%;
+    max-width: 1500px;
+    padding: 2.6rem 3.2rem 4rem;
+}
+
+
+/* ============================================================
+   04. TYPOGRAPHY
+   ============================================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--locus-text);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    line-height: 1.12;
+}
+
+h2 {
+    font-size: 1.65rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p,
+li {
+    color: var(--locus-muted);
+    line-height: 1.7;
+}
+
+small {
+    color: var(--locus-muted);
+}
+
+a {
+    color: var(--locus-primary);
+    text-decoration: none;
+
+    &:hover {
+        color: var(--locus-primary-hover);
+    }
+}
+
+
+/* ============================================================
+   05. SIDEBAR
+   ============================================================ */
+
+[data-testid="stSidebar"] {
+    background: var(--locus-surface);
+    border-right: 1px solid var(--locus-border);
+
+    > div:first-child {
+        background: var(--locus-surface);
+    }
+}
+
+[data-testid="stSidebarContent"] {
+    padding: 1.4rem 1rem 1.2rem;
+}
+
+
+/* Brand */
+
+.locus-brand {
+    padding: 0.8rem 0.7rem 1.8rem;
+
+    &-logo {
+        display: block;
+        width: 145px;
+        height: auto;
+        max-width: 100%;
+        object-fit: contain;
+        object-position: left center;
+        margin-bottom: 12px;
+    }
+
+    &-name {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        font-size: 1.65rem;
+        font-weight: 800;
+        letter-spacing: -0.075em;
+        color: var(--locus-text);
+
+        > span:first-child {
+            color: var(--locus-primary);
+        }
+
+        .brand-ai {
+            color: var(--locus-text);
+        }
+    }
+
+    &-description {
+        margin-top: 5px;
+        color: var(--locus-muted);
+        font-family: $font-mono;
+        font-size: 0.57rem;
+        letter-spacing: 0.14em;
+    }
+
+    &-line {
+        height: 1px;
+        margin-top: 1.5rem;
+        background: var(--locus-border);
+    }
+}
+
+.brand-indicator {
+    width: 7px;
+    height: 7px;
+    margin-left: 5px;
+    border-radius: 50%;
+    background: var(--locus-primary);
+    box-shadow: 0 0 12px var(--locus-primary-border);
+}
+
+.sidebar-section-label {
+    padding: 0.5rem 0.7rem 0.7rem;
+    color: var(--locus-subtle);
+    font-family: $font-mono;
+    font-size: 0.58rem;
+    letter-spacing: 0.13em;
+}
+
+
+/* Navigation */
+
+[data-testid="stSidebarNav"] {
+    padding-top: 0.4rem;
+
+    ul {
+        gap: 4px;
+    }
+
+    li {
+        margin: 0;
+    }
+
+    a {
+        min-height: 42px;
+        padding: 0.65rem 0.8rem;
+
+        border: 1px solid transparent;
+        border-radius: $radius-md;
+
+        color: var(--locus-muted);
+        font-size: 0.83rem;
+
+        transition:
+            background $transition,
+            border-color $transition,
+            color $transition;
+
+        &:hover {
+            background: var(--locus-surface-alt);
+            color: var(--locus-text);
+        }
+
+        &[aria-current="page"] {
+            background: var(--locus-primary-soft);
+            border-color: var(--locus-primary-border);
+            color: var(--locus-primary);
+            font-weight: 600;
+
+            svg {
+                color: var(--locus-primary);
+            }
+        }
+    }
+
+    /* Preserve Streamlit Material icon typography */
+
+    [data-testid="stIconMaterial"] {
+        font-family: "Material Symbols Rounded" !important;
+        font-weight: normal;
+        font-style: normal;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        display: inline-block;
+        font-feature-settings: "liga";
+        -webkit-font-feature-settings: "liga";
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+
+/* Sidebar footer */
+
+.sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    margin: 2rem 0.7rem 0;
+    padding-top: 1.1rem;
+
+    border-top: 1px solid var(--locus-border);
+
+    color: var(--locus-subtle);
+    font-family: $font-mono;
+    font-size: 0.52rem;
+    letter-spacing: 0.04em;
+
+    span:not(.sidebar-footer-dot) {
+        color: var(--locus-primary);
+    }
+
+    &-dot {
+        width: 6px;
+        height: 6px;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: var(--locus-success);
+    }
+}
+
+
+/* ============================================================
+   06. PAGE STRUCTURE
+   ============================================================ */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--locus-border) !important;
+    border-radius: $radius-lg;
+}
+
+[data-testid="stHorizontalBlock"] {
+    gap: 1rem;
+}
+
+[data-testid="stMainBlockContainer"] {
+    min-width: 0;
+}
+
+hr {
+    margin: 1.5rem 0;
+    border-color: var(--locus-border);
+    opacity: 0.8;
+}
+
+
+/* ============================================================
+   07. METRICS
+   ============================================================ */
+
+[data-testid="stMetric"] {
+    min-width: 0;
+    padding: 1.25rem 1.35rem;
+
+    background: var(--locus-surface);
+    border: 1px solid var(--locus-border);
+    border-radius: $radius-lg;
+
+    transition:
+        border-color $transition,
+        transform $transition;
+
+    &:hover {
+        border-color: var(--locus-primary-border);
+        transform: translateY(-2px);
+    }
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--locus-muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--locus-text);
+    font-size: 1.7rem;
+    font-weight: 650;
+    letter-spacing: -0.045em;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 0.72rem;
+}
+
+
+/* ============================================================
+   08. BUTTONS
+   ============================================================ */
+
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] button {
+    min-height: 40px;
+    padding: 0.55rem 1rem;
+
+    border: 1px solid var(--locus-border-strong);
+    border-radius: $radius-md;
+
+    background: var(--locus-surface-alt);
+    color: var(--locus-text);
+
+    font-family: $font-primary;
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    transition:
+        background $transition,
+        border-color $transition,
+        color $transition,
+        transform $transition;
+
+    &:hover {
+        border-color: var(--locus-primary);
+        background: var(--locus-primary-soft);
+        color: var(--locus-primary);
+        transform: translateY(-1px);
+    }
+
+    &:focus {
+        box-shadow: 0 0 0 2px var(--locus-primary-border);
+    }
+
+    &[kind="primary"] {
+        border-color: var(--locus-primary);
+        background: var(--locus-primary);
+        color: #07151B;
+
+        &:hover {
+            border-color: var(--locus-primary-hover);
+            background: var(--locus-primary-hover);
+            color: #FFFFFF;
+        }
+    }
+}
+
+
+/* ============================================================
+   09. INPUTS & SELECTORS
+   ============================================================ */
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea {
+    min-height: 40px;
+
+    border: 1px solid var(--locus-border-strong);
+    border-radius: $radius-md;
+
+    background: var(--locus-input-bg);
+    color: var(--locus-text);
+
+    font-family: $font-primary;
+    font-size: 0.82rem;
+
+    &:focus {
+        border-color: var(--locus-primary);
+        box-shadow: 0 0 0 1px var(--locus-primary-border);
+    }
+}
+
+.stSelectbox,
+.stMultiSelect {
+    [data-baseweb="select"] {
+        min-height: 40px;
+        border-color: var(--locus-border-strong);
+        border-radius: $radius-md;
+        background: var(--locus-input-bg);
+    }
+}
+
+[data-baseweb="popover"] {
+    border: 1px solid var(--locus-border);
+    border-radius: $radius-md;
+    background: var(--locus-surface);
+}
+
+[data-baseweb="menu"] {
+    background: var(--locus-surface);
+
+    li {
+        color: var(--locus-text);
+
+        &:hover {
+            background: var(--locus-surface-hover);
+        }
+    }
+}
+
+.stTextInput label,
+.stSelectbox label,
+.stMultiSelect label,
+.stNumberInput label,
+.stDateInput label,
+.stSlider label,
+.stRadio label,
+.stCheckbox label,
+.stToggle label {
+    color: var(--locus-muted);
+    font-size: 0.76rem;
+    font-weight: 500;
+}
+
+
+/* ============================================================
+   10. TABS
+   ============================================================ */
+
+.stTabs {
+    [data-baseweb="tab-list"] {
+        gap: 1.2rem;
+        border-bottom: 1px solid var(--locus-border);
+    }
+
+    [data-baseweb="tab"] {
+        padding: 0.7rem 0.2rem;
+        color: var(--locus-muted);
+        font-size: 0.8rem;
+    }
+
+    [aria-selected="true"] {
+        color: var(--locus-primary) !important;
+    }
+
+    [data-baseweb="tab-highlight"] {
+        background: var(--locus-primary);
+    }
+}
+
+
+/* ============================================================
+   11. DATAFRAMES & TABLES
+   ============================================================ */
+
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    border: 1px solid var(--locus-border);
+    border-radius: $radius-lg;
+    overflow: hidden;
+}
+
+
+/* ============================================================
+   12. EXPANDERS
+   ============================================================ */
+
+[data-testid="stExpander"] {
+    border: 1px solid var(--locus-border);
+    border-radius: $radius-md;
+    background: var(--locus-surface);
+
+    summary {
+        color: var(--locus-text);
+        font-size: 0.82rem;
+
+        &:hover {
+            color: var(--locus-primary);
+        }
+    }
+}
+
+
+/* ============================================================
+   13. ALERTS & STATUS
+   ============================================================ */
+
+[data-testid="stAlert"] {
+    border: 1px solid var(--locus-border);
+    border-radius: $radius-md;
+    background: var(--locus-surface-alt);
+
+    p {
+        color: var(--locus-text);
+    }
+}
+
+[data-testid="stAlertContainer"] {
+    border-radius: $radius-md;
+}
+
+
+/* ============================================================
+   14. PROGRESS & LOADING
+   ============================================================ */
+
+.stProgress > div > div > div {
+    background: var(--locus-primary);
+}
+
+[data-testid="stSpinner"] {
+    color: var(--locus-primary);
+}
+
+
+/* ============================================================
+   15. SCROLLBAR
+   ============================================================ */
+
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+
+    &-track {
+        background: var(--locus-bg);
+    }
+
+    &-thumb {
+        border-radius: 10px;
+        background: var(--locus-border-strong);
+
+        &:hover {
+            background: var(--locus-muted);
+        }
+    }
+}
+
+
+/* ============================================================
+   16. ACCESSIBILITY & MOTION
+   ============================================================ */
+
+:focus-visible {
+    outline: 2px solid var(--locus-primary);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ============================================================
+   17. RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1100px) {
+    .block-container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.5rem 1rem 2.5rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 1rem;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.35rem;
+    }
+
+    .locus-brand {
+        padding-bottom: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .block-container {
+        padding-left: 0.8rem;
+        padding-right: 0.8rem;
+    }
+}
+
+
+/* ============================================================
+   ALERT CONTENT — THEME-AWARE TEXT
+   ============================================================ */
+
+[data-testid="stAlert"] {
+    [data-testid="stAlertContentInfo"],
+    [data-testid="stAlertContentWarning"],
+    [data-testid="stAlertContentSuccess"],
+    [data-testid="stAlertContentError"] {
+
+        p,
+        span,
+        div {
+            color: var(--locus-text) !important;
+        }
+    }
+
+    [data-testid="stMarkdownContainer"] p {
+        color: var(--locus-text) !important;
+    }
+}

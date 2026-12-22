@@ -1,0 +1,41 @@
+{
+  "target": "target_consumption_kwh",
+  "series_keys": [
+    "territory_code",
+    "voltage_level"
+  ],
+  "train_start": "2021-11-01",
+  "train_end": "2025-08-01",
+  "test_start": "2025-09-01",
+  "test_end": "2026-08-01",
+  "train_rows": 205385,
+  "test_rows": 53336,
+  "test_months": 12,
+  "baseline_seasonal_naive": {
+    "mae": 89899.76044827135,
+    "rmse": 658221.8076304706
+  },
+  "linear_regression": {
+    "mae": 103322.6769267162,
+    "rmse": 621064.9343637292
+  },
+  "feature_columns": [
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_6",
+    "lag_12",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "month_sin",
+    "month_cos",
+    "year",
+    "upac_installations_lag_1",
+    "upac_capacity_kw_lag_1",
+    "active_cpes_lag_1",
+    "contracts_by_power_band_lag_1",
+    "contracted_power_lag_1",
+    "power_contracts_lag_1",
+    "voltage_level"
+  ]
+}

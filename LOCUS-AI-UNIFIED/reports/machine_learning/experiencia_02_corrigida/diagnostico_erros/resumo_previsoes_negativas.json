@@ -1,0 +1,19 @@
+{
+  "negative_predictions": 14,
+  "distinct_territories": 11,
+  "months": [
+    "2026-03",
+    "2026-04"
+  ],
+  "voltage_levels": [
+    "Muito Alta, Alta e Média Tensões"
+  ],
+  "mean_actual_consumption_kwh": 3050.513785714286,
+  "mean_negative_prediction_kwh": -1265.3779827093988,
+  "minimum_prediction_kwh": -3202.274356795475,
+  "maximum_prediction_kwh": -93.40662880567834,
+  "mean_baseline_prediction_kwh": 2893.7732142857144,
+  "mean_missing_numeric_features": 0.0,
+  "max_recalculation_difference": 7.450580596923828e-09,
+  "output_file": "D:\\PC\\School\\GitHub\\LOCUS-AI\\LOCUS_AI\\reports\\machine_learning\\experiencia_02_corrigida\\diagnostico_erros\\previsoes_negativas_detalhe.csv"
+}

@@ -1,0 +1,3 @@
+﻿model;anomaly_rows;negative_predictions;predictions_over_2x_actual;errors_above_q99
+baseline;71;0;66;5
+regression;214;9;201;5
