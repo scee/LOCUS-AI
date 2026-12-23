@@ -1,0 +1,1 @@
+import{os as e}from"./index.Cf43AZAx.js";var t=function(){return e.Date.now()};export{t};

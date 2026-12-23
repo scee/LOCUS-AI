@@ -37,8 +37,9 @@ if CSS_PATH.exists():
 # 03. THEME SYSTEM
 # ============================================================
 
-if "dark_mode" not in st.session_state:
-    st.session_state.dark_mode = True
+# The current release uses the dark appearance exclusively. Keep the light
+# palette below for a future, deliberate reactivation of theme switching.
+st.session_state.dark_mode = True
 
 
 DARK_THEME = {
@@ -125,7 +126,7 @@ LIGHT_THEME = {
 }
 
 
-theme = DARK_THEME if st.session_state.dark_mode else LIGHT_THEME
+theme = DARK_THEME
 
 theme_css = "\n".join(
     f"--locus-{key}: {value};"
@@ -189,19 +190,8 @@ else:
 
 
 # ============================================================
-# 05. THEME CONTROL
+# 05. SIDEBAR FOOTER
 # ============================================================
-
-st.sidebar.markdown(
-    '<div class="sidebar-section-label">PREFERENCES</div>',
-    unsafe_allow_html=True,
-)
-
-st.sidebar.toggle(
-    "Dark Mode",
-    key="dark_mode",
-    help="Switch between dark and light appearance.",
-)
 
 st.sidebar.markdown(
     """

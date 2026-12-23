@@ -1,0 +1,1 @@
+import{s as e}from"./rolldown-runtime.DJdMvP4l.js";import{$ as t,Us as n,Vs as r,ot as i}from"./index.Cf43AZAx.js";var a=e(n(),1),o=e=>{let n=n=>{let{width:a,elementRef:o}=t();return r(i,{ref:o,children:r(e,{...n,width:a})})};return n.displayName=`withCalculatedWidth(${e.displayName||e.name})`,(0,a.default)(n,e)};export{o as t};

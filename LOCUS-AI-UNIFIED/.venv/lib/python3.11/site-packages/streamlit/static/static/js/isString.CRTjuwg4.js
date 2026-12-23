@@ -1,0 +1,1 @@
+import{as as e,is as t,ts as n}from"./index.Cf43AZAx.js";var r=`[object String]`;function i(i){return typeof i==`string`||!n(i)&&t(i)&&e(i)==r}export{i as t};

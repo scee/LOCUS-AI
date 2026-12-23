@@ -1,0 +1,1 @@
+import{s as e}from"./rolldown-runtime.DJdMvP4l.js";import{Ks as t,Xr as n}from"./index.Cf43AZAx.js";var r=e(t(),1);function i(e,t,i){let a=n(e=>{i&&!e.defaultPrevented&&i(t)});(0,r.useEffect)(()=>{let t=e?.current?.form;return t?.addEventListener(`reset`,a),()=>{t?.removeEventListener(`reset`,a)}},[e])}export{i as t};
